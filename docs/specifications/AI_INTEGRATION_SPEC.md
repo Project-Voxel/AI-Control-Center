@@ -7,8 +7,8 @@ Design and planning only. Proposed controls are not implemented or verified. Tea
 ## Candidate matrix
 | Integration | State | Boundary |
 |---|---|---|
-| Unreal native AI / Assistant | Intended; research pending | Use selected engine's documented capability where suitable |
-| Unreal MCP | Candidate | Verify official or third-party origin, compatibility and supported commands |
+| Unreal native AI / Assistant | Intended; UE 5.9 documentary evidence | Use selected engine's documented capability where suitable |
+| Unreal MCP | Official UE 5.9 documented; not tested | Local unauthenticated endpoint; version and tool scope must be validated |
 | Blender native AI / add-ons / MCP | Conditional | Only evaluate if available and compatible |
 | OpenAI / ChatGPT / Codex | Candidate | Confirm account/API access, terms, tool permissions and cost |
 | Anthropic / Claude / Claude Code | Candidate | Same validation |
@@ -25,3 +25,6 @@ Discover approved capability; classify task and data; check actor and scope; sel
 
 ## Failure and validation
 Unsupported version, unavailable API, denied scope, timeout, malformed output and prompt-injection attempts must fail safely. Verify read-only operation before any write, isolated sandbox before production, then reversible edits and independent review. Planned tests: capability registry accuracy; no Gemini fallback; denied write; malformed response; context isolation; native editor proof; rollback; cost limits. Record official sources and evidence in future compatibility records.
+
+## Research checkpoint
+See [feasibility report](../research/AI_FEASIBILITY_REPORT.md), [source register](../research/SOURCE_REGISTER.md), [risks](../research/INTEGRATION_RISKS.md) and [validation plan](../testing/AI_INTEGRATION_VALIDATION_PLAN.md). All integrations remain unapproved and NOT TESTED. Blender Lab full-text review remains OPEN and production use HOLD; no direct or indirect Gemini routing permitted. Prefer native editor integration and local agents; do not expose unauthenticated endpoints. Account/plan eligibility and exact installed versions remain unverified.

@@ -15,3 +15,6 @@ Exit criteria: agreed requirements and architecture, recorded decisions, approve
 
 ## Documentation foundation
 Draft specifications, policies and governance documents are now available via the [README](../README.md). Review them as part of step 1; do not treat their presence as team approval or technical validation. The license decision remains open. Record decisions and acceptance evidence before progressing to implementation.
+
+## Technical discovery checkpoint — 2026-12-14
+Initial documentary research for step 3 is recorded in [AI feasibility report](research/AI_FEASIBILITY_REPORT.md). Phase 01 remains active; Phase 02 research has begun without approving implementation. Review [sources](research/SOURCE_REGISTER.md), [risks](research/INTEGRATION_RISKS.md) and [validation plan](testing/AI_INTEGRATION_VALIDATION_PLAN.md). Next: confirm team requirements and exact versions, obtain full Blender source evidence, validate account eligibility and provider routing on paper, and agree the storage architecture. No installations, connections or runtime tests authorized by this update.

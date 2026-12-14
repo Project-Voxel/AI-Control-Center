@@ -38,6 +38,13 @@ AI Control Center is intended to help a team of human developers coordinate AI t
 - [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md)
 - [Changelog](CHANGELOG.md) · [License decision (open)](docs/governance/LICENSE_DECISION.md)
 
+## Technical feasibility research
+
+- [AI feasibility report](docs/research/AI_FEASIBILITY_REPORT.md)
+- [Official source register](docs/research/SOURCE_REGISTER.md)
+- [Integration risks](docs/research/INTEGRATION_RISKS.md)
+- [Planned validation cases](docs/testing/AI_INTEGRATION_VALIDATION_PLAN.md)
+
 ## Public repository boundary
 
 This repository is public. Do not commit credentials, private conversations, personal data, proprietary game assets, private machine paths or confidential project information. The actual game and its data may use a separate restricted workspace, subject to team approval.

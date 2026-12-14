@@ -15,6 +15,8 @@ Concept baseline: v0.2.3 | 2026-12-14
 | Storage and synchronization | OPEN |
 | Documentation foundation | DESIGNED — draft specifications and policies added |
 | License decision | OPEN |
+| AI feasibility research | DOCUMENTED — initial review; Blender full-text access limited |
+| Integration qualification | OPEN — all runtime cases NOT TESTED |
 | Software implementation | NOT STARTED |
 | Technical integration tests | NOT TESTED |
 

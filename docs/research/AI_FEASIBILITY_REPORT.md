@@ -1,0 +1,42 @@
+# AI Integration Feasibility Report v1.0
+
+**Date:** 2026-12-14 | **Baseline:** concept v0.2.3 | **Status:** documentary research, partial source access; all runtime tests NOT TESTED.
+**Starting checkpoint:** b02a27480f0118d0b3eef6ac6b24510e09f0744e09382e43d91832d08a9007c4
+
+## Executive decision
+Technically promising, conditional GO for further design and approved isolated tests; NO-GO for production connections or implementation at this stage. Reuse editor-native facilities first. No Gemini, direct or fallback. No software or live connections were created. See [sources](SOURCE_REGISTER.md), [risk register](INTEGRATION_RISKS.md) and [validation plan](../testing/AI_INTEGRATION_VALIDATION_PLAN.md).
+
+Evidence labels: DOCUMENTED = official documentation supports the claim; LIMITED = official indexed excerpt only or incomplete information; EXPERIMENTAL = vendor maturity designation, not our validation; OPEN = unknown; NOT TESTED = no local proof. No provider is selected or purchased.
+
+## Capability matrix
+| Candidate | Documented capabilities | Limits and maturity | Project suitability |
+|---|---|---|---|
+| Unreal Assistant, UE 5.9 | Editor panel can host Codex, Claude Code and other supported ACP agents; connects to one editor | External-agent mode experimental, disabled by default; capabilities differ by harness [S01,S02] | Primary candidate for editor workflow |
+| Unreal MCP, UE 5.9 | Registered C++/Python tools and resources; external MCP clients; per-editor configuration | No prompts support; local endpoint lacks authentication; serialized game-thread calls [S01] | Primary local candidate |
+| Unreal 5.9 experimental toolsets | World Partition, Data Layers, source control, input, navigation, UI tools, Fab and profiling capabilities | Exact operations depend on plugins, version, permissions; Fab rights and costs require review [S02] | Evaluate individual toolsets, not all by default |
+| Unreal Python | Editor automation and extensible tools | Expanded scripting experimental in 5.9; not a runtime game scripting commitment [S01,S02,S03] | Use only where native tools insufficient |
+| Blender Lab MCP | Indexed official Lab material describes add-on and execution of AI-generated Python | LIMITED source access; arbitrary code can remove or disclose data; Lab work has no promised release timeline [S04–S07] | Research only; production HOLD |
+| Blender core AI | May 2026 Foundation statement and June guidelines indicate no planned generative art/mesh functionality | LIMITED; do not generalize to all AI/ML features or third-party add-ons [S08,S09] | Manual asset workflow remains viable |
+| ChatGPT | Custom MCP plugin workflow, remote endpoint or supported secure tunnel | Local server not directly accessible; account/workspace eligibility and permissions apply; not a generic API session [S10] | Human planning/review first; custom connection conditional |
+| OpenAI Responses API | Remote MCP tools and configurable approval [S11] | API credentials, cost, data handling and reachable endpoint needed; no direct access to desktop loopback | Optional service adapter |
+| Codex CLI/IDE | MCP stdio and Streamable HTTP, configurable tools/timeouts [S12] | Workspace and sandbox approval controls; local vs remote execution differs | Strong candidate for local code/editor tasks |
+| Codex SDK/app server | Programmatic local threads and custom clients [S13] | TypeScript library requires Node 18+; former codex mcp-server command removed according to current SDK docs | Future orchestration candidate; no obsolete server dependency |
+| Claude / Claude API | Model/API features and agent capabilities [S14] | Access, costs and data permissions separate from editor | Optional review/planning adapter |
+| Claude Code | MCP, repository coding and permission controls [S15,S16] | Workspace trust and permissions do not replace tool-side safety | Strong alternative local agent |
+| Claude Agent SDK | Python/TypeScript embedding, tools, hooks, permissions [S17] | Third-party use of claude.ai login/rate limits requires prior approval; use authorized API authentication | Future orchestration candidate |
+| MCP | Open protocol for tool/resource/prompt interfaces; authorization evolving [S18] | Version/transport/capability mismatch, no automatic security or shared memory | Common adapter boundary |
+
+## UE version strategy
+5.9 is the documentation target for the cited features, not a mandatory project engine version or a claim that every UE5 release supports them. Confirm exact installed engine, plugin versions, platform, agent versions and project compatibility. Discover tool names and supported operations at runtime after authorization. The cited Unreal Insights, UI and new production toolsets are experimental; do not enable all toolsets or migrate a production project simply to obtain AI functionality. In-game NPC AI is separate and outside scope.
+
+## Integration topology proposal
+Each development PC owns its local editor, local agent process and configurable SSD workspace. Local Codex OR Claude Code may connect to that PC's Unreal MCP, with reviewed tool allowlists and approval. The control center coordinates task metadata, permissions, approved context and evidence; it does not need to proxy every editor call. Shared GitHub/asset storage is separate from the editor endpoint and remains undecided. Do not expose unauthenticated Unreal or Blender endpoints to LAN/public internet; a future remote connector must enforce authorization, data minimization and isolation at the server side. No network or hosting selection is approved.
+
+## Practical task allocation
+ChatGPT/Claude: human-directed concept, requirements, review and planning. Codex/Claude Code: C++, documentation, builds and tests after approval. Unreal Assistant/MCP: editor inspection and approved reversible operations. Blender: manual asset authoring by default; experimental AI only on disposable copies after safety review. AI Control Center: coordination, capability inventory, task ownership, conflict handling and evidence. No claim of autonomous end-to-end game creation or reliable automatic Blueprint generation.
+
+## Commercial and privacy constraints
+ChatGPT/API billing is separate [S19]; verify actual per-user entitlements before selection. Claude Agent SDK authentication restrictions are documented [S17]. Obtain team approval for account ownership, budget caps, model terms, data retention and confidentiality. Review generated content, Fab/third-party asset licenses and provider terms before distribution. No subscription costs, provider plan availability or local hardware compatibility verified for either developer.
+
+## Open decisions and next gate
+Select exact UE and Blender versions; confirm native Assistant backend/routing excludes Gemini or disable the unverified route; choose initial Codex or Claude Code candidate; agree workspace identities, asset store and backup; define approved tool subset and test dataset. Blender source pages failed direct retrieval, so full-text validation, release/add-on compatibility and safety remain OPEN. See validation plan. No runtime gate is passed.
