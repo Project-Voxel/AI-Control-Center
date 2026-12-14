@@ -1,54 +1,48 @@
-# Coordination Contracts and State Model
+# Human Task, Prompt and Evidence Templates
 
-**Revision:** 1.0-draft | **Date:** 2026-12-14 | **Concept:** v0.2.3 | **State:** DESIGNED / approval OPEN / NOT IMPLEMENTED / NOT TESTED
+**Concept:** v0.3.0 | **Date:** 2026-12-14 | **Status:** repository-only direction confirmed; procedures proposed where not approved.
 
-Design only. No configuration, code, infrastructure, provider connection or security setting changes authorized. Gemini excluded. Starting checkpoint: 0630bd8d863c1b25d58434780b00c46d446b77c878a6d6b9137cf6d66fe4d2fb.
+AI Control Center (ACC) is a central GitHub repository for human coordination of AI-assisted game development, not a standalone application. No custom dashboard, AI engine, router, SDK adapter, database, backend, installer or updater is planned. No software, connection, settings change or runtime test is authorized by this revision.
 
-## Contract principles
-Logical versioned contracts, not executable schemas or APIs. Use opaque IDs; UTC timestamps; project-scoped authorization; compare-and-set state revisions; stable correlation and idempotency IDs. Unknown major schema versions rejected; optional fields forward-compatible only after validation. No raw secrets, private machine paths, full personal chat history or unrestricted commands in shared metadata.
+Copyable Markdown/text records, not APIs, schemas, executable contracts or a database design. Use approved GitHub Issues/Projects or Markdown for non-confidential items; authorized restricted workspace for game-sensitive content. No live tasks or GitHub features created merely because templates exist.
 
-| Record | Required logical fields | Authority |
-|---|---|---|
-| Project | project ID, approved requirement baseline, owner role, classification, workspace policy | Human project owner |
-| Device/workspace | device ID, owner, project ID, version, health, local root reference | Local developer; actual path local only |
-| Capability | client/provider/model identity, mode/executor, version, operations, effects, supported transport, trust boundary, availability timestamp | Registry; verified by local adapter |
-| Task | task ID, project, revision, owner, requirement refs, intent, allowed resources/effects, baseline, dependencies, evidence criteria, budget | Coordinator + authorized human |
-| Context bundle | bundle ID/revision, approved references, classification, allowed recipient, redaction/expiry | Context owner and reviewer |
-| Approval | approval ID, actor, task revision, target device/instance, operation+argument scope, asset/version, expiry, policy version | Independent eligible human when required |
-| Lease | asset/workspace ID, authoritative revision, owner, lease token, expiry, fencing/version | Selected authoritative lock store; OPEN |
-| Execution | execution ID, task/approval/lease refs, client/provider, session ref, status, timestamps, idempotency key | Approved local adapter or human handoff |
-| Result | execution ID, outcome, proposed changes, changed artifact refs, checks, uncertainty, costs if available, evidence refs | Executor; not acceptance authority |
-| Evidence | case ID, baseline, expected/actual, sanitized artifact/hash where available, reviewer, result | Independent reviewer |
-| Event | event ID, revision, actor, type, correlation, timestamp, sanitized details | Append-only logical history; actual storage OPEN |
-
-## Task lifecycle
-```mermaid
-stateDiagram-v2
- [*] --> OPEN
- OPEN --> ASSIGNED
- ASSIGNED --> READY
- READY --> IN_PROGRESS: valid scope and approval
- IN_PROGRESS --> REVIEW: result returned
- IN_PROGRESS --> UNCERTAIN: timeout or lost executor
- IN_PROGRESS --> BLOCKED: known failure
- UNCERTAIN --> REVIEW: reconcile actual state
- UNCERTAIN --> BLOCKED: unresolved
- REVIEW --> VERIFIED: human acceptance evidence
- REVIEW --> REJECTED
- VERIFIED --> CLOSED
- BLOCKED --> ASSIGNED: reviewed recovery and new scope
- REJECTED --> ASSIGNED: revised task
- OPEN --> CANCELED
- ASSIGNED --> CANCELED
- READY --> CANCELED
- IN_PROGRESS --> CANCEL_REQUESTED
- CANCEL_REQUESTED --> UNCERTAIN: effects unknown
- CANCEL_REQUESTED --> CANCELED: no further effects confirmed
+## Task packet (copy into selected existing AI client)
+```text
+Task ID / owner / reviewer:
+Objective and requirement references:
+Target project, repository, branch/commit or approved local reference:
+Approved context and source versions:
+Selected client/model/provider:
+Allowed files, actions and permissions:
+Prohibited actions/data:
+Dependencies, asset owner and lock/revision:
+Expected deliverable and acceptance criteria:
+Approval reference and stop conditions:
 ```
-READY/CANCEL_REQUESTED/UNCERTAIN/CANCELED are proposed refinements of existing collaboration lifecycle; retain OPEN, ASSIGNED, IN_PROGRESS, REVIEW, VERIFIED, CLOSED, BLOCKED, REJECTED. Cancellation is not rollback. Failure status of a case separate from task state and requirement acceptance. State transitions require actor scope, revision and prerequisites; no direct IN_PROGRESS to CLOSED. Reopening requires new revision and review, not erasing evidence.
 
-## Logical operations
-Register/refresh capability; create/assign task; build context; request/decide/revoke approval; acquire/renew/release authorized lock; prepare handoff; report event/result; cancel; reconcile; review evidence; close. Each operation has authenticated actor, project, expected revision, correlation and denial reason. No implementation transport specified. Human handoff must be able to populate same records without claiming automated enforcement; external client action is out-of-band until verified. A coordinator cannot enforce a client's internal tools by metadata alone. Reject automation if effective enforcement not available.
+## Specialist prompts
+| Role | Prompt to append to task packet |
+|---|---|
+| Project planner | Break goal into dependencies, human-owned tasks, risks and acceptance criteria. Do not implement or assume missing approvals. |
+| Unreal developer | Inspect authorized Unreal version/scope. Propose minimal C++/Blueprint changes; only execute permitted actions. Report build/test evidence, not assumed success. |
+| Blender/asset specialist | Prepare asset workflow with units, naming, materials, provenance and reviewed export/import. Blender MCP HOLD; do not execute AI-generated Blender code. |
+| Code reviewer | Review only approved diff against requirements, security and performance. Report severity, evidence and correction; do not overwrite author's files. |
+| QA reviewer | Identify reproducible tests, expected/observed results and evidence. Mark unexecuted cases NOT TESTED. |
+| Repository maintainer | Inspect baseline and approved paths, check links/privacy, preserve history; no settings changes without explicit approval. |
 
-## Concurrency and recovery
-Deduplicate event IDs. Use expected revision checks and authoritative lock service with fencing where supported; if storage cannot enforce fencing, require exclusive human ownership and reviewed publish, not a fictional enforced lock. Expired or revoked approval/lease blocks new operations; in-flight effects require reconciliation. On coordinator outage allow private drafts only, not new shared writes. On crash preserve before/after state and manifest; no retry of uncertain mutation. Status UNKNOWN distinct from failed/healthy. Independent backup of metadata and source assets, retention and restore objectives OPEN. No public raw output. See [security architecture](../architecture/DEPLOYMENT_SECURITY_ARCHITECTURE.md), [collaboration](COLLABORATION_SPEC.md), [synchronization](SYNCHRONIZATION_SPEC.md).
+## Result and handoff
+```text
+Task ID / baseline / actor / selected client and version:
+Outcome: PASS / FAIL / BLOCKED / NOT TESTED (with scope):
+Changed files or approved references:
+Actual checks, results, evidence and reviewer:
+Asset provenance, lock/revision and transfer manifest if applicable:
+Uncertainty, errors, remaining risks and recovery:
+Next human decision / next task:
+```
+Never publish private prompts, credentials, local paths or proprietary game details. Verify results independently.
+
+## Human-maintained states
+OPEN -> ASSIGNED -> READY (approval checked) -> IN_PROGRESS -> REVIEW -> VERIFIED -> CLOSED. BLOCKED/REJECTED/UNCERTAIN/CANCEL_REQUESTED/CANCELED as needed. Canceled does not imply rollback. Human reconciles uncertain effects before retry. Preserve prior record revisions and review comments; no automated state machine/event service. One owner per asset; if actual lock enforcement unavailable, coordinate exclusive human ownership and reviewed publish. Human convention is not a technical lock.
+
+See [collaboration](COLLABORATION_SPEC.md), [master prompt](../MASTER_PROMPT.md), [client handoff](../architecture/CLIENT_COORDINATION_ARCHITECTURE.md) and [sync](SYNCHRONIZATION_SPEC.md).

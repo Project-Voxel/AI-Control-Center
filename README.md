@@ -2,9 +2,9 @@
 
 > Central coordination of AI-assisted game development for collaborative Unreal Engine 5+ projects.
 
-**Concept version:** 0.2.3 | **Status:** Design only | **Updated:** 2026-12-14
+**Concept version:** 0.3.0 | **Status:** Repository documentation and coordination | **Updated:** 2026-12-14
 
-AI Control Center is intended to help a team of human developers coordinate AI tools, game development tasks, shared project knowledge and asset workflows.
+AI Control Center (ACC) is a central GitHub repository for human coordination of AI-assisted game development, not a standalone application. No custom dashboard, AI engine, router, SDK adapter, database, backend, installer or updater is planned. Humans coordinate through Markdown and approved existing GitHub features.
 
 ## Confirmed direction
 
@@ -56,17 +56,17 @@ AI Control Center is intended to help a team of human developers coordinate AI t
 - [Repository protection review](docs/governance/REPOSITORY_PROTECTION_REVIEW.md)
 - [Dated source evidence notes](docs/research/SOURCE_EVIDENCE_SNAPSHOTS.md)
 
-## Technical architecture — proposed
+## Repository operating model and AI collaboration
 
-- [System architecture](docs/architecture/SYSTEM_ARCHITECTURE.md)
+- [Repository operating model](docs/architecture/SYSTEM_ARCHITECTURE.md)
 - [Existing client coordination](docs/architecture/CLIENT_COORDINATION_ARCHITECTURE.md)
-- [Coordination contracts](docs/specifications/COORDINATION_CONTRACTS.md)
-- [Deployment and trust boundaries](docs/architecture/DEPLOYMENT_SECURITY_ARCHITECTURE.md)
+- [Task, prompt and evidence templates](docs/specifications/COORDINATION_CONTRACTS.md)
+- [Existing tool security boundaries](docs/architecture/DEPLOYMENT_SECURITY_ARCHITECTURE.md)
 - [Architecture decisions](docs/architecture/ARCHITECTURE_DECISIONS.md)
-- [Architecture qualification plan](docs/testing/ARCHITECTURE_VALIDATION_PLAN.md)
+- [Coordination verification plan](docs/testing/ARCHITECTURE_VALIDATION_PLAN.md)
 
 ## Public repository boundary
 
 This repository is public. Do not commit credentials, private conversations, personal data, proprietary game assets, private machine paths or confidential project information. The actual game and its data may use a separate restricted workspace, subject to team approval.
 
-No software, workflows, AI connections or Unreal/Blender plugins are implemented by this concept initialization.
+The former standalone application direction is superseded. No ACC software is planned. Actual game development belongs in an approved separate game workspace. No new integrations, workflows or settings changes are performed by this revision.

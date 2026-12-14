@@ -2,7 +2,7 @@
 
 **Baseline:** concept v0.2.3 | **Document revision:** 1.0-draft | **Date:** 2026-12-14
 
-Design and planning only. Proposed controls are not implemented or verified. Team approval is required before implementation.
+Repository coordination documentation. Proposed procedures and existing-tool controls require team approval and separate verification.
 
 ## Identity and roles
 Each developer uses a separate identity; no shared tokens. Proposed roles: Owner (scope and policy approval), Administrator (platform settings), Developer (assigned code/assets), Designer/Artist (assigned content), Tester (verification), Viewer (read only). An AI agent acts on behalf of an authorized human with narrower privileges, never as an independent owner.
@@ -19,5 +19,8 @@ Use reviewed branches or equivalent change proposals, source-control locks for n
 ## Proposed acceptance cases
 Two independent identities; denied cross-project access; concurrent task assignment; binary edit collision; rejected review; audit reconstruction; revoked user access; offline reconnection without lost changes. Hosting and identity provider remain open.
 
-## Proposed lifecycle refinement
-[Coordination contracts](COORDINATION_CONTRACTS.md) add READY, CANCEL_REQUESTED, UNCERTAIN and CANCELED to the proposed existing lifecycle, without changing requirement acceptance. Task approval and actual client enforcement are separate; lost executor does not imply rollback. Manual-first handoff, individual accounts and private shared context; no cross-PC credential or conversation sync. Design pending approval.
+## Human-maintained task lifecycle
+Use [task and result templates](COORDINATION_CONTRACTS.md) with existing GitHub issues/PRs/Markdown where approved, or restricted records for private work. READY, CANCEL_REQUESTED, UNCERTAIN and CANCELED are manual status refinements. No task engine, API or backend. Verify actual effects before retrying; no shared credentials or private chat synchronization.
+
+## Repository-only scope (v0.3.0)
+Human coordination, not an ACC application. Existing platform permissions and independent reviews are required.

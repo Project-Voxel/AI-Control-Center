@@ -1,29 +1,19 @@
-# Deployment and Trust Boundary Architecture
+# Existing Tool and Data Security Boundaries
 
-**Revision:** 1.0-draft | **Date:** 2026-12-14 | **Concept:** v0.2.3 | **State:** DESIGNED / approval OPEN / NOT IMPLEMENTED / NOT TESTED
+**Concept:** v0.3.0 | **Date:** 2026-12-14 | **Status:** repository-only direction confirmed; procedures proposed where not approved.
 
-Design only. No configuration, code, infrastructure, provider connection or security setting changes authorized. Gemini excluded. Starting checkpoint: 0630bd8d863c1b25d58434780b00c46d446b77c878a6d6b9137cf6d66fe4d2fb.
+AI Control Center (ACC) is a central GitHub repository for human coordination of AI-assisted game development, not a standalone application. No custom dashboard, AI engine, router, SDK adapter, database, backend, installer or updater is planned. No software, connection, settings change or runtime test is authorized by this revision.
 
-## Trust zones
-| Zone | Data / identity | Default access |
-|---|---|---|
-| Z1 Public GitHub | Reviewed public documentation | No secrets, production assets or private records |
-| Z2 Private coordination store (candidate) | Shared task metadata, approvals and sanitized evidence | Authenticated project roles; provider access not implicit |
-| Z3 Developer PC workspace | Local source, SSD mapping, account and editor | Individual identity; approved roots; no other PC access |
-| Z4 Isolated editor test environment | Synthetic assets and reviewed client/server versions | Low privilege, local-only endpoints, approved egress; no host production mounts |
-| Z5 External provider | Minimal approved context and output | Explicit provider identity, terms, classification, authorized account |
-| Z6 Backup/asset authority (candidate) | Versioned protected assets and recovery copies | Separate access and retention; not raw MCP traffic |
+No ACC application is deployed. Boundaries of existing tools and human workflows:
+| Area | Data and control |
+|---|---|
+| Public ACC GitHub | Reviewed public documentation; no private game assets, accounts or chat history |
+| Approved restricted location | Private task/context/evidence; authorized team members; location OPEN |
+| Developer PC / SSD | Individual account and OS permissions; approved roots |
+| Isolated test environment | Synthetic data, restricted process/network, no production mounts |
+| External AI provider | Minimal approved context, verified non-Gemini route, account eligibility/terms |
+| Asset store / backups | Approved version control, locking, independent recovery; choice OPEN |
 
-No chosen service, OS sandbox, database, network or identity provider. No new security layer is assumed implemented. Prefer existing platform enforcement and native APIs; add only proven necessary mediation.
+Humans review scope; existing GitHub/OS/client/asset-store controls enforce actual access. Documentation, prompts, tool annotations and client allowlists are not security boundaries. Unreal MCP is Experimental, local and unauthenticated [S01]; generic dispatch must not defeat operation-level restrictions. Do not expose raw editor endpoints across PCs, LAN, WSL/VM or Internet. If native controls and independent isolation cannot demonstrate safety, use manual tools rather than build an ACC bridge. Blender weak sandbox is not containment [S29]; B-G0 BLOCKED and execution HOLD.
 
-## Proposed authorization policy
-Owner approves scope, costs, provider and data policy; maintainer reviews Git changes; developer owns assigned task/workspace; artist owns assigned assets; tester/reviewer validates; viewer read-only. Proposed roles, no people assigned. AI acts under a human principal with narrower privileges, never owns approvals. Deny by default unknown project/device, expired grant, unapproved operation/data/recipient, or excluded provider. Approval binds task revision, exact resource/operation, expiry and target instance; changing scope requires new approval. Revocation blocks new calls; stop/reconcile in-flight writes. Never assume a UI prompt enforces editor-side policy.
-
-## Enforcement points
-At coordinator: identity, project membership, revision, permission and approval. At local execution boundary: process identity, allowed workspace and effective tool/argument scope, lock, instance, network and secret isolation. At asset/version store: authoritative revision/lock and reviewed publish. At external provider: only approved recipient and minimal classified context; actual vendor retention/terms and egress must be reviewed. Native Unreal MCP has no authentication and is experimental [S01]; generic dispatcher can access underlying tools by arguments. Loopback and client-side allowlist alone do not prove safety. If effective operation-level boundary cannot be demonstrated, do not enable automated editor mutation; manual workflow remains. Blender code execution not constrained by upstream weak sandbox [S29]; B-G0 BLOCKED, production/execution HOLD. No raw editor endpoint exposed across LAN, WSL/VM, cloud or public Internet.
-
-## Secrets, logging, privacy
-Per-user provider authentication, protected credential store, no shared tokens or secret sync. Do not require reading private conversations or account history. Store minimal private session reference only when needed; no secret values in command args, public logs or templates. Redact asset paths, screenshots, prompts and metadata before evidence publication. Maintain append-only logical event record with access control and retention; do not claim cryptographic tamper resistance without proof. User-approved external disclosure and model route; local MCP does not imply offline inference. Threats: prompt injection, generic dispatch, compromised local process, stale locks, wrong project, credential theft, supply chain, unknown model fallback and data leakage. See [risk register](../research/INTEGRATION_RISKS.md).
-
-## Operational sequencing and recovery
-First manual task coordination; later isolated read-only proof; then independently reviewed reversible writes; then two-PC synchronization and backup restore; production only after explicit authorization. Stop on unauthorized effect or uncertain state, isolate affected process, preserve private evidence, restore from approved baseline, review and reauthorize. No automatic failover to a different AI vendor or editor. Repository protection remains OPEN; [review](../governance/REPOSITORY_PROTECTION_REVIEW.md) is not applied. Public/private repository choice for actual game remains OPEN.
+Individual credentials, protected storage, no cross-PC credential sync/private chat copying. Local MCP does not mean local inference. Review provider data handling, egress, asset rights and version provenance. Stop on unknown provider, unauthorized access or uncertain write; preserve private evidence and restore approved state before retry. No settings changed. See [security policy](../../SECURITY.md), [risks](../research/INTEGRATION_RISKS.md) and [repository protection](../governance/REPOSITORY_PROTECTION_REVIEW.md).

@@ -2,7 +2,7 @@
 
 **Baseline:** concept v0.2.3 | **Document revision:** 1.0-draft | **Date:** 2026-12-14
 
-Design and planning only. Proposed controls are not implemented or verified. Team approval is required before implementation.
+Repository coordination documentation. Proposed procedures and existing-tool controls require team approval and separate verification.
 
 ## Candidate matrix
 | Integration | State | Boundary |
@@ -19,8 +19,8 @@ Design and planning only. Proposed controls are not implemented or verified. Tea
 
 MCP is a protocol, not a model or proof of editor capability. A product name does not establish access to a service. Vendor details are deliberately not asserted without current version-specific evidence.
 
-## Logical adapter contract
-Capability declaration: provider/tool ID, version, supported operations, data classes, read/write scope, side effects, prerequisites, availability, provenance and approval policy. Request: task ID, project ID, actor, approved scope, context references and expected result. Result: status, output references, proposed changes, errors, model/tool version and audit correlation ID. Secrets must never appear in these records.
+## Human capability and task record
+Record the existing client, provider/model, exact version, permitted operations, local or cloud mode, data class, prerequisites, owner, approval and evidence in an approved Markdown/task record. This is not an API or adapter contract. Use the [task template](COORDINATION_CONTRACTS.md).
 
 ## Execution flow
 Discover approved capability; classify task and data; check actor and scope; select permitted route; present a change proposal for sensitive writes; execute only with approval; validate output; record result. No automatic fallback across providers without equivalent authorization. Treat generated code, assets and tool responses as untrusted until reviewed. Prefer existing native functionality; do not duplicate it without a documented reason.
@@ -40,5 +40,8 @@ Treat Unreal MCP as Experimental overall. ChatGPT Desktop may use local MCP; Web
 ## Desktop detailed research boundary
 See [Desktop research](../research/CHATGPT_DESKTOP_MCP_RESEARCH.md) and [RT-T03 subplan](../testing/CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md). Local transport does not establish compatibility, offline inference or security. Verify actual Desktop/Classic, mode, executor, account and exact versions. Unreal HTTP and Blender STDIO are candidate transports; never expose raw editor endpoints or enable generic dispatch/arbitrary Python in read-only scope without an independently proven operation-level boundary. Conflicting Unreal auto-start documentation requires actual version inspection. Blender source BLOCKED; execution HOLD. No connection or config created.
 
-## Coordination design refinement
-[Existing client architecture](../architecture/CLIENT_COORDINATION_ARCHITECTURE.md) defines manual handoff L0, conditional SDK L1, optional app-server L2 and gap-driven mediation L3. No arbitrary existing chat control or consumer token reuse. [Contracts](COORDINATION_CONTRACTS.md) and [trust boundaries](../architecture/DEPLOYMENT_SECURITY_ARCHITECTURE.md) are proposals; actual execution enforcement and approvals required. All integration states unchanged.
+## Repository-only coordination
+[Client procedure](../architecture/CLIENT_COORDINATION_ARCHITECTURE.md) describes human handoff to existing ChatGPT Desktop, Codex or Claude. No custom SDK adapter, app-server client, automated dispatcher or bridge is a deliverable. Native MCP/ACP remain optional, version-specific and separately authorized. If actual controls cannot be proven, use manual tools. No integrations tested.
+
+## Repository-only scope (v0.3.0)
+ACC is a GitHub coordination repository, not a standalone application. No custom dashboard, AI engine, service, database, installer or updater is planned.

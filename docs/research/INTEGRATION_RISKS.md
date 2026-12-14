@@ -17,7 +17,7 @@ Date: 2026-12-14. All controls proposed, none implemented. Severity is a prelimi
 | AI-R11 | High | Parallel calls, stale state, partial editor write | Serialize per editor; validate baseline; reversible test changes; audit partial failure | Engine lead | OPEN / proposed only | High (conservative, unverified) |
 | AI-R12 | Medium | AI generated asset/code rights and quality | Provenance, license and independent review before importing/distributing | Asset lead | OPEN / proposed only | Medium (conservative, unverified) |
 | AI-R13 | Medium | Inaccessible Blender full source and uncertain version | Obtain full official material, pin add-on revision and inspect code before any test | Asset lead | OPEN / prerequisite BLOCKED | Medium (conservative, unverified) |
-| AI-R14 | Medium | Obsolete Codex MCP server interface | Use current documented SDK/app server if needed; avoid removed CLI server command | Integration lead | OPEN / proposed only | Medium (conservative, unverified) |
+| AI-R14 | Medium | Obsolete Codex MCP server interface | Retain removal evidence as reference; use supported existing clients, no custom SDK/app-server adapter | Integration lead | OPEN / proposed only | Medium (conservative, unverified) |
 | AI-R15 | High | Blender package/tag/manifest mismatch or stale index [S20–S23,S26] | Pin and verify actual release artifacts and provenance; do not infer package defect | Asset lead | OPEN / prerequisite BLOCKED | High (conservative, unverified) |
 | AI-R16 | High | Blender TCP bridge access and authorization unproven [S25] | No remote exposure; independently prove effective process/VM boundary; client approvals alone insufficient | Security reviewer | OPEN / prerequisite BLOCKED | High (conservative, unverified) |
 | AI-R17 | High | Scene inspection or screenshots disclose project data [S24] | Synthetic assets, output review and explicit approved provider/data policy | Asset lead + Security reviewer | OPEN / proposed only | High (conservative, unverified) |
@@ -42,3 +42,6 @@ No new AI risk IDs; existing risks remain OPEN, residual severity unchanged and 
 | AI-R05,R11 | Shared config same host only; instance identity, serialized writes, stale catalog/timeouts and two-PC isolation (D-T03,T10,T11,T17). |
 
 See [Desktop research](CHATGPT_DESKTOP_MCP_RESEARCH.md) and [Desktop validation subplan](../testing/CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md). All mitigation proposals unimplemented.
+
+## Repository-only scope (v0.3.0)
+Existing risk IDs/severity and historical research retained. Human task routing and native platform permissions replace proposed automated orchestration. AI-R14 is a reference compatibility risk if relevant to existing tools; no custom adapter planned. No risk control qualified. Blender remains HOLD.

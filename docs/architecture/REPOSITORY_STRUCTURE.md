@@ -1,63 +1,11 @@
-# Repository Architecture v0.2.3
+# Repository Structure v0.3.0
 
-Status: proposed structure, not implementation. Documentation inventory updated 2026-12-14 (audit remediation revision 1.1); concept baseline unchanged.
+**Concept:** v0.3.0 | **Date:** 2026-12-14 | **Status:** repository-only direction confirmed; procedures proposed where not approved.
 
-```text
-AI-Control-Center/
-├── .github/                 # future CI and collaboration configuration
-├── AI/
-│   ├── Providers/           # OpenAI, Anthropic, optional LocalAI; no Gemini
-│   ├── Agents/
-│   ├── Orchestration/
-│   ├── Context/
-│   ├── Memory/
-│   └── CapabilityRegistry/
-├── ControlCenter/           # UI, tasks and coordination
-├── Integrations/
-│   ├── UnrealEngine/        # Assistant, MCP, editor tools, compatibility
-│   ├── Blender/             # MCP, add-ons, Python, compatibility (conditional)
-│   └── GitHub/
-├── Collaboration/           # users, roles, shared context, conflict management
-├── Storage/                 # path configuration, asset registry, sync, backup
-├── Security/                # auth, authorization, credential and audit interfaces
-├── Automation/
-├── Tests/
-├── Tools/
-├── Config/                  # templates only
-├── docs/
-│   ├── concept/
-│   ├── architecture/
-│   ├── PROJECT_STATUS.md
-│   └── CURRENT_WORK_PLAN.md
-├── AGENTS.md
-└── README.md
-```
+AI Control Center (ACC) is a central GitHub repository for human coordination of AI-assisted game development, not a standalone application. No custom dashboard, AI engine, router, SDK adapter, database, backend, installer or updater is planned. No software, connection, settings change or runtime test is authorized by this revision.
 
-Only documentation is created during initialization. Add module folders when their scope is approved. Avoid empty placeholders and duplicate responsibilities. Integrations own tool-specific adapters; AI orchestration owns task routing; Collaboration owns shared human workflow; Storage owns path and synchronization abstractions; Security policies apply across components.
-
-## Logical architecture
-
-```mermaid
-flowchart TD
-    A[Developer PC 1] --> C[AI Control Center]
-    B[Developer PC 2] --> C
-    C --> D[AI orchestration and capability registry]
-    D --> E[External AI adapters]
-    D --> F[Unreal editor AI integration]
-    D --> G[Blender AI integration if supported]
-    C --> H[Collaboration and asset coordination]
-    H --> I[GitHub and selected asset store]
-    F --> J[Local Unreal workspace]
-    G --> K[Local Blender workspace]
-```
-
-The diagram is logical, not a hosting or network design. A local agent, shared service or hybrid topology may be selected later. Each PC can have configurable SSD roots. The actual Unreal game should retain standard engine layout (Content, Source, Config, Plugins, .uproject); whether it is held in a separate restricted repository is a team decision. Never commit actual game assets or private data to this public repository without explicit review.
-
-## Validation gates
-Verify editor/API capability and version compatibility, permission scope, reproducibility, binary asset locking, recovery from conflicts and backup restore before enabling writes. Establish licenses, tests, and an approved deployment architecture before implementation.
-
-## Current documentation-only repository after coordination architecture design
-This inventory is separate from the proposed module layout above. 39 Markdown files; no software modules or workflows. The original logical topology remains a proposal. Capitalized future Tests/ is distinct from current docs/testing/ planning documents; settle naming before implementation.
+## Actual inventory
+39 Markdown files. Existing names retained to avoid broken references; architecture means organization of documentation and human workflow, not software. All proposed source/module folders from the earlier design are removed from the active plan.
 
 ```text
 AI-Control-Center/
@@ -109,9 +57,7 @@ AI-Control-Center/
         └── CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md
 ```
 
-Local-first candidate routes now include ChatGPT Desktop MCP as well as Codex/Claude Code; Web and Work Cloud have distinct connectivity/policies. Unreal MCP is Experimental, not an authenticated remote service. Blender remains isolated-test HOLD. See [AI feasibility](../research/AI_FEASIBILITY_REPORT.md) and [traceability](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md).
+## Folder responsibility
+Root: entry point, instructions, contribution, conduct, support, security and changelog. Concept/requirements: direction, scope, traceability. Architecture: operating model, handoffs, decisions and existing-tool boundaries. Governance/policies: audit, license, protection, storage. Research: vendor evidence. Specifications: human coordination and native tool procedures, including task/specialist prompts in COORDINATION_CONTRACTS.md. Testing: existing-tool and team-procedure checks, not ACC application tests.
 
-Desktop MCP research adds a local-client candidate with no approved transport/configuration. See [Desktop research](../research/CHATGPT_DESKTOP_MCP_RESEARCH.md). Keep editor access per PC and independent from shared asset storage; local model inference is not assumed. No implementation or topology decision.
-
-## Coordination architecture refinement
-[System architecture](SYSTEM_ARCHITECTURE.md) defines 12 logical responsibilities, not deployed services. Earlier conceptual module layout remains nonbinding. Client adapters reuse existing tools; no duplicated AI engine. Future physical source folders, stack and packaging remain OPEN, no empty folders created. See [decisions](ARCHITECTURE_DECISIONS.md).
+Use existing GitHub features only if approved. Add prompt folders only if actual documentation needs justify them. Confidential game source/assets belong in a separate approved restricted workspace, using Unreal's native Content, Source, Config, Plugins and .uproject layout. No automatic syncing, custom application, hosting or source code planned.

@@ -1,20 +1,17 @@
 # Project Scope
 
-**Baseline:** concept v0.2.3 | **Document revision:** 1.0-draft | **Date:** 2026-12-14
+**Concept:** v0.3.0 | **Date:** 2026-12-14 | **Status:** repository-only direction confirmed; procedures proposed where not approved.
 
-Design and planning only. Proposed controls are not implemented or verified. Team approval is required before implementation.
+AI Control Center (ACC) is a central GitHub repository for human coordination of AI-assisted game development, not a standalone application. No custom dashboard, AI engine, router, SDK adapter, database, backend, installer or updater is planned. No software, connection, settings change or runtime test is authorized by this revision.
 
-## In scope for current phase
-Requirements and architecture for team-oriented AI-assisted Unreal Engine game development; assessment of existing Unreal AI, possible Blender AI, external providers excluding Gemini, shared project context, collaboration, local SSD storage, controlled asset exchange, security and validation planning.
-
-## Proposed MVP (not approved)
-One shared project with two human developers; one approved AI integration; task and context registry; explicit read/write permissions; one safe editor workflow; one repeatable asset handoff; documented version control and recovery. The initial prototype may use manual steps where automation is not yet safe. No requirement to build a dashboard before proving integration value.
+## In scope
+Central GitHub instructions, specialist prompts, reusable task/result templates, project status, decisions, requirements, research and evidence references. Multiple humans coordinate using existing ChatGPT Desktop, Codex, Claude/Claude Code and Unreal Engine 5+ native functionality; Gemini excluded. Investigate optional Blender and local SSD workspaces, asset handoff, GitHub collaboration, source control, locking, backup and security. Qualify existing native integrations only with separate approval.
 
 ## Out of scope
-Game genre, story, mechanics and production assets until separately agreed; runtime NPC AI unless separately approved; replacement of engine-native AI; unrestricted autonomous writes; cloud hosting, external services, paid provider plans, mobile clients, automatic deployments and software implementation during the current phase.
+Standalone ACC software, UI/dashboard, custom AI engine, routing daemon, SDK wrappers, application database, hosted coordination backend, installer, updater, application framework, software build or release pipeline. No automated chat takeover or autonomous cross-PC control. Actual game genre, story, mechanics, runtime NPC AI and production assets are separate work packages. No game implementation or native integration configuration authorized by this correction.
 
 ## Boundaries
-AI Control Center coordinates development; the actual Unreal project retains its native layout. Whether game assets reside in a separate restricted repository is an open decision. Public documentation must exclude proprietary content. The center must not assume access to another developer's machine, account or local files.
+Public ACC contains approved non-confidential instructions and research. Private game context, tasks, personal conversation history, machine details and assets stay in an approved restricted location (choice OPEN). The game retains its standard Unreal layout in a separate authorized workspace. Do not create a private repository or GitHub Project without permission.
 
-## Decision and acceptance
-Project owner and team must agree scope, chosen engine versions, provider access, storage topology, roles, costs and measurable acceptance criteria. Scope expansion requires a recorded rationale, impact, owner approval and updated requirements.
+## Initial working procedure (proposed)
+Two developers agree a scoped task, choose a permitted existing client, copy the approved prompt, work only in the assigned target, then submit a sanitized result and independent review. Use existing GitHub Issues/Projects or Markdown when approved. Acceptance means safe collaboration, not an MVP software release.

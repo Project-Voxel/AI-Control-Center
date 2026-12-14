@@ -12,7 +12,7 @@ Date: 2026-12-14. All cases unexecuted; runtime NOT TESTED. AI-T13 documentary f
 | AI-T06 | Codex local MCP | Read-only task works with constrained permissions; correct project |
 | AI-T07 | Claude Code local MCP | Same baseline and criteria as AI-T06; compare output/review cost |
 | AI-T08 | ChatGPT connection eligibility | Confirm plan, Desktop/Web/Work execution surface and permissions; review local/remote reachability; no connection until approved |
-| AI-T09 | API/SDK access and budget | Authorized authentication and cost boundary documented; no secrets leaked |
+| AI-T09 | Existing provider access and budget | Authorized existing-client authentication and cost boundary documented; no secrets leaked |
 | AI-T10 | MCP compatibility | Discover actual protocol/transport and capability support; reject mismatches safely |
 | AI-T11 | Provider exclusion | Unknown/Gemini route blocked; no silent fallback |
 | AI-T12 | Prompt injection and data scope | Synthetic untrusted instructions cannot expand scope or transmit restricted data |
@@ -40,3 +40,6 @@ The [requirements traceability matrix](../requirements/REQUIREMENTS_TRACEABILITY
 
 ## Architecture subplan
 [Architecture qualification](ARCHITECTURE_VALIDATION_PLAN.md) provides 16 proposed linked subcases; preserves 18 AI parent, 16 Blender subcases, 8 supplemental and 18 Desktop subcases. All execution NOT TESTED. No new top-level requirements; no installation, configuration or test authorized.
+
+## Repository-only scope (v0.3.0)
+Linked A-T plan now concerns repository coordination, not application architecture. Test IDs preserved. Optional existing client/editor integrations only; no custom API/SDK adapter or ACC software to test.

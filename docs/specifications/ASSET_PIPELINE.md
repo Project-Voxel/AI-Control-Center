@@ -2,7 +2,7 @@
 
 **Baseline:** concept v0.2.3 | **Document revision:** 1.0-draft | **Date:** 2026-12-14
 
-Design and planning only. Proposed controls are not implemented or verified. Team approval is required before implementation.
+Repository coordination documentation. Proposed procedures and existing-tool controls require team approval and separate verification.
 
 ## Proposed lifecycle
 Create source in Blender or approved tool → register asset → export using approved profile → validate → stage and lock → import into Unreal → review in editor → commit/publish version → record provenance. Blender is provisional; the pipeline must allow alternative approved authoring tools.
@@ -18,3 +18,6 @@ Use approved binary locking; preserve prior source and imports; avoid overwritin
 
 ## Acceptance
 Representative static mesh, material/texture, rigged/animated asset if in scope, repeat import, missing dependency, invalid units, license review, conflicting edit and restoration. Record exact versions and reproducible export/import settings before qualification.
+
+## Repository-only scope (v0.3.0)
+This is a human-directed workflow with existing Blender/Unreal tools. No custom ACC asset application, importer or bridge is planned. Blender AI execution remains HOLD; actual asset development requires separate authorization.

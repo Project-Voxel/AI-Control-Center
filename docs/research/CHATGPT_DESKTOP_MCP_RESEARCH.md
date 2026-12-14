@@ -4,7 +4,7 @@
 **Disposition:** documentary feasibility GO; runtime qualification OPEN; all tests NOT TESTED; no implementation or connection authorized. Blender execution remains HOLD; source prerequisite BLOCKED. Gemini excluded.
 
 ## 1. Executive conclusion
-The new ChatGPT desktop app on Windows/macOS includes Chat, Work and Codex. Its documented MCP transport support offers a credible existing client for local editor tools. Unreal MCP (UE 5.9) and Blender Lab MCP have compatible transport candidates, but no direct end-to-end Desktop interoperability has been demonstrated here. Reusing an existing client may reduce custom UI/agent work; AI Control Center could focus on task coordination, scoped context, permissions, asset ownership, synchronization and evidence. This is a proposed architecture, not a decision to replace the application or choose a provider.
+The new ChatGPT desktop app on Windows/macOS includes Chat, Work and Codex. Its documented MCP transport support offers a credible existing client for local editor tools. Unreal MCP (UE 5.9) and Blender Lab MCP have compatible transport candidates, but no direct end-to-end Desktop interoperability has been demonstrated here. AI Control Center is a GitHub coordination repository. Human developers use existing clients and record approved tasks, context, asset ownership and evidence; no custom UI, agent engine or application is planned. No provider is selected.
 
 ## 2. Source and product-surface boundaries
 All claims are documentary; see [source register](SOURCE_REGISTER.md) and [dated evidence](SOURCE_EVIDENCE_SNAPSHOTS.md). S32, S33, S10, S01, S38–S42 were reviewed on 2026-12-14; S40 Blender README and S04 project warning are official indexed excerpts only; direct access failed again. S01 and S41 disagree on default plugin/server activation; do not infer actual settings from either page.
@@ -37,7 +37,7 @@ flowchart TD
   D -->|Local Streamable HTTP| U[Unreal MCP in isolated editor]
   D -->|Local STDIO| B[Blender MCP process - HOLD]
   B -->|Local TCP| A[Blender add-on - HOLD]
-  H --> C[AI Control Center coordination concept]
+  H --> C[GitHub ACC documentation and human task records]
   C --> S[Reviewed task, asset and evidence records]
   S --> G[GitHub and future restricted asset store]
 ```
@@ -83,7 +83,7 @@ Proposal: use existing Desktop/Codex/Claude tools per developer for authorized l
 | Existing Desktop local MCP | Single familiar client, avoids reinventing UI | First feasibility candidate, not chosen; Unreal synthetic read-only first after approval |
 | Codex / Claude Code local | Existing coding agents; independent comparison | Alternative, keep available |
 | Unreal Assistant ACP | Editor-native agent UI | Evaluate exact agent and provider, one editor per panel |
-| Custom AI Control Center client/bridge | Potential enforced boundaries and coordination | Defer until evidence identifies missing capabilities; no implementation |
+| Manual GitHub handoff | No custom client/bridge; use approved existing tools | Confirmed repository-only scope |
 | Remote tunnel/Web | Remote access where supported | Not necessary for initial local design; raw unauthenticated editor endpoints never exposed |
 | Manual Blender | Asset development without unrestricted AI code | Retain provisional alternative while MCP HOLD |
 
@@ -91,3 +91,6 @@ Proposed acceptance plan: [Desktop MCP validation subplan](../testing/CHATGPT_DE
 
 ## 9. Remaining gaps and decisions
 Exact Windows app/Classic distinction, actual account entitlement, chosen execution mode and OS boundary on both PCs; Unreal exact version and effective toolsets/settings; actual MCP protocol negotiation, tool schemas, state/timeout behavior; enforced local authorization and restricted data egress; Blender full source/tag/package/bridge review; team licensing/budget/storage decisions. Do not claim production readiness, locally running inference or verified compatibility. No code, configuration, plugin, connection, installation, test or security setting change performed.
+
+## Repository-only scope (v0.3.0)
+Any native MCP connection is optional separately approved use of existing software, not development of an ACC connector. If native controls inadequate, use manual tools. Existing transport findings and test IDs retained; no interoperability proved.

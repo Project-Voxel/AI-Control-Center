@@ -2,7 +2,7 @@
 
 **Baseline:** concept v0.2.3 | **Document revision:** 1.0-draft | **Date:** 2026-12-14
 
-Design and planning only. Proposed controls are not implemented or verified. Team approval is required before implementation.
+Repository coordination documentation. Proposed procedures and existing-tool controls require team approval and separate verification.
 
 ## Proposed storage classification
 | Data | Intended location | Rule |
@@ -23,3 +23,6 @@ Record authoritative location per asset class, owner, version, checksum where ap
 
 ## Acceptance
 Two different workspace roots, missing drive, insufficient disk, interrupted copy, checksum mismatch and independent restore must be tested before operational qualification. See [Synchronization](../specifications/SYNCHRONIZATION_SPEC.md).
+
+## Repository-only scope (v0.3.0)
+The ACC SSD directory, if used, is a checkout of Markdown coordination documentation, not an application installation. Actual game files and private task records stay in approved restricted storage. No custom synchronization service planned; assess existing tools and human procedures.

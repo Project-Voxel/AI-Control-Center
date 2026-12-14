@@ -41,3 +41,6 @@ IDs are subcases of existing RT-T03, not independent requirements or extra top-l
 
 ## Evidence template and stop rules
 Record case ID, parent, exact app/OS/engine/plugin/provider/protocol versions, executor/instance identifier (sanitized), baseline commit and asset manifest, approval scope, expected/actual results, state diff, safe network observations, effective allowed operations, outcome (PASS/FAIL/BLOCKED/NOT TESTED), reviewer, rollback result and open risks. Keep private details out of public GitHub. No production credentials or file paths. Stop on unknown route, unreviewed executable, unrestricted dispatcher in inspection scope, unexpected writes/egress, wrong editor instance, isolation failure, unauthorized account access or uncertain mutation. Preserve evidence and recover before retry. A startup success or tool listing alone is not functional or security qualification.
+
+## Repository-only scope (v0.3.0)
+Cases concern existing ChatGPT Desktop and native editor tools, not an ACC client or service. All execution remains NOT TESTED; no connection configured; Blender source prerequisite BLOCKED.

@@ -2,7 +2,7 @@
 
 **Baseline:** concept v0.2.3 | **Document revision:** 1.0-draft | **Date:** 2026-12-14
 
-Design and planning only. Proposed controls are not implemented or verified. Team approval is required before implementation.
+Repository coordination documentation. Proposed procedures and existing-tool controls require team approval and separate verification.
 
 ## Expected behavior
 Treat developers, contributors and reviewers respectfully. Welcome different experience levels, give specific constructive feedback, credit contributions and respect privacy, accessibility and intellectual property. Humans are accountable for AI-assisted actions and content.
@@ -15,3 +15,6 @@ Report privately to an authorized maintainer; an independent contact should be d
 
 ## Scope
 Applies to project collaboration, issues, reviews and project-related communications. Team approval of enforcement roles and appeal process remains open.
+
+## Repository-only scope (v0.3.0)
+This repository is for human collaboration using existing AI tools. Humans retain responsibility for task assignment, review and decisions. No ACC application or autonomous agent system is planned.

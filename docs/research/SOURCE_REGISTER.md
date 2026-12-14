@@ -78,3 +78,6 @@ S01,S10,S32,S33 re-opened; S04 direct retry blocked, S40 indexed only. 42 regist
 | S46 | [Codex MCP server removal](https://learn.chatgpt.com/docs/mcp-server) | INDEX | Removed server, app-server not an MCP drop-in |
 
 S13 and S17 re-opened; S01 official indexed content reconfirmed experimental/local unauthenticated editor boundary. S43–S46 extend source register to 46 entries. These are source links and paraphrased research notes, not immutable archives or runtime proof. No new Blender full-source review. See [client coordination](../architecture/CLIENT_COORDINATION_ARCHITECTURE.md).
+
+## Repository-only scope (v0.3.0)
+All S01–S46 entries, access classifications and prior research dates retained unchanged. SDK, app-server and API sources are historical/vendor reference evidence, not ACC implementation choices. No external sources re-fetched or access statuses upgraded in this documentation-only correction.

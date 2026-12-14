@@ -56,3 +56,6 @@ Full direct upstream documentation and exact tag source; full release commit has
 
 ## Audit follow-up — 2026-12-14
 Repeated direct retrieval of S04, S20, S21 and S29 failed; release/manifest index evidence remains limited. The full-source prerequisite AI-T13/B-T01 is BLOCKED, runtime cases NOT TESTED, execution/production HOLD. Do not equate these states or upgrade historical index evidence to full retrieval. See [source evidence notes](SOURCE_EVIDENCE_SNAPSHOTS.md) and [audit register](../governance/AUDIT_REMEDIATION_REGISTER.md).
+
+## Repository-only scope (v0.3.0)
+Findings concern optional use of existing Blender Lab MCP, not creation of an ACC integration or application. Manual Blender remains a candidate; full source BLOCKED, execution HOLD. No new source recheck, configuration or test performed by this revision.

@@ -2,7 +2,7 @@
 
 **Baseline:** concept v0.2.3 | **Document revision:** 1.0-draft | **Date:** 2026-12-14
 
-Design and planning only. Proposed controls are not implemented or verified. Team approval is required before implementation.
+Repository coordination documentation. Proposed procedures and existing-tool controls require team approval and separate verification.
 
 ## Options (decision pending)
 | Candidate | Strength | Evaluate |
@@ -27,3 +27,6 @@ Non-mergeable binary files need ownership or enforced locks; text merges require
 
 ## Acceptance scenarios
 Two machines with different roots; new file; modified text; locked binary; stale version; interrupted transfer; corrupted bytes; missing disk; offline edits; conflict preservation; permission denied; restore from backup. Define throughput and retention targets after representative asset inventory.
+
+## Repository-only scope (v0.3.0)
+The proposed transaction describes a human-reviewed transfer using existing version control or storage tools, not a custom synchronization engine. If a capability cannot be enforced by the selected tool, stop or use a reviewed manual procedure. Storage choice remains OPEN.

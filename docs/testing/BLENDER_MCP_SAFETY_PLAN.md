@@ -47,3 +47,6 @@ Independent security review and actual proof of containment, permission enforcem
 
 ## Audit status and client extension
 B-G0 and B-T01 source prerequisite remain BLOCKED after direct retrieval retries. B-G1–B-G4 and execution tests NOT TESTED; B-G5 and all execution/production HOLD. Desktop local MCP is an additional candidate under B-T07/B-T14 and RT-T03 of [traceability](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md); compatibility and containment must be demonstrated separately for each approved client. Do not connect any client or perform tests under this document update.
+
+## Repository-only scope (v0.3.0)
+Cases concern existing Blender Lab MCP and approved native clients, not an ACC adapter. No test or installation approved by this correction; B-G0 BLOCKED and execution HOLD.

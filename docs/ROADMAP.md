@@ -1,21 +1,18 @@
-# Project Roadmap
+# Repository Coordination Roadmap
 
-**Baseline:** concept v0.2.3 | **Document revision:** 1.0-draft | **Date:** 2026-12-14
+**Concept:** v0.3.0 | **Date:** 2026-12-14 | **Status:** repository-only direction confirmed; procedures proposed where not approved.
 
-Design and planning only. Proposed controls are not implemented or verified. Team approval is required before implementation.
+AI Control Center (ACC) is a central GitHub repository for human coordination of AI-assisted game development, not a standalone application. No custom dashboard, AI engine, router, SDK adapter, database, backend, installer or updater is planned. No software, connection, settings change or runtime test is authorized by this revision.
 
 | Phase | Objective | Exit gate | Status |
 |---|---|---|---|
-| 01 | Concept and requirements | Team agrees scope and requirements | Active |
-| 02 | Technical discovery | Verified provider/editor capability, SSD and asset-store options | Research in progress; formal entry OPEN |
-| 03 | Architecture and governance | Approved ADRs, data boundaries, roles, MVP and test plan | Open |
-| 04 | Development foundation | Approved repository and build/test design | Open |
-| 05 | Isolated prototype | Representative AI/editor task and collaboration proof | Open |
-| 06 | MVP integration | Approved requirements pass on selected PCs | Open |
-| 07 | Qualification | Security, recovery and release acceptance evidence | Open |
-| 08 | Release and maintenance | Approved distribution and support policy | Open |
+| 01 | Scope and repository foundation | Consistent instructions and requirements | ACTIVE; direction corrected |
+| 02 | Technical discovery | Existing AI/editor capability and storage options researched | Research in progress; formal entry OPEN |
+| 03 | Collaboration procedures | Agreed roles, prompts, task handoff, privacy and review | OPEN |
+| 04 | Storage and project setup planning | Approved game workspace, version control, locking and backups | OPEN |
+| 05 | Trial of existing tools | Separately approved synthetic task and handoff | OPEN / NOT TESTED |
+| 06 | Team workflow qualification | Two developers demonstrate safe scoped work and recovery | OPEN / NOT TESTED |
+| 07 | Routine game-project coordination | Approved procedures, evidence and residual risks | HOLD |
+| 08 | Repository maintenance | Keep prompts, research, policies and status current | OPEN |
 
-No dates, staffing allocations, budget or technology stack are committed. Implementation phases require explicit approval. Dependencies: engine/version choice, provider access, storage/locking, license, privacy boundary and human workflow. Record blocked gates rather than skipping them. The [Current Work Plan](CURRENT_WORK_PLAN.md) controls immediate work.
-
-## Phase status rule
-Phase 01 is the active approved planning scope. Documentary discovery activities for Phase 02 have started, but the phase has not formally passed its entry gate. The [audit register](governance/AUDIT_REMEDIATION_REGISTER.md) and [requirements traceability](requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md) track open findings and qualification. No later implementation phase is authorized.
+No ACC software development, stack selection, application prototype, build or release phase exists. Any future game code or native integration configuration requires separate authorization. No dates or budget commitments. See [current work plan](CURRENT_WORK_PLAN.md), [decisions](architecture/ARCHITECTURE_DECISIONS.md) and [traceability](requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md).

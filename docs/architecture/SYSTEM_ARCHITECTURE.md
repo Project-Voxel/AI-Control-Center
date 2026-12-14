@@ -1,55 +1,37 @@
-# AI Control Center — System Architecture
+# Repository Operating Model — No Application
 
-**Revision:** 1.0-draft | **Date:** 2026-12-14 | **Concept:** v0.2.3 | **State:** DESIGNED / approval OPEN / NOT IMPLEMENTED / NOT TESTED
+**Concept:** v0.3.0 | **Date:** 2026-12-14 | **Status:** repository-only direction confirmed; procedures proposed where not approved.
 
-Design only. No configuration, code, infrastructure, provider connection or security setting changes authorized. Gemini excluded. Starting checkpoint: 0630bd8d863c1b25d58434780b00c46d446b77c878a6d6b9137cf6d66fe4d2fb.
+AI Control Center (ACC) is a central GitHub repository for human coordination of AI-assisted game development, not a standalone application. No custom dashboard, AI engine, router, SDK adapter, database, backend, installer or updater is planned. No software, connection, settings change or runtime test is authorized by this revision.
 
-## Purpose and architectural drivers
-Coordinate existing ChatGPT Desktop, Codex and Claude clients for a multi-developer Unreal Engine 5+ project. Retain the native tools and their account boundaries. Blender and multi-PC SSD workspaces remain provisional; no game genre, engine minor version, provider, hosting, storage or programming stack selected. Requirements R-01–15 remain unchanged; see [traceability](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md). This is a target design, not an installed system.
-
-## Context and containers
+## Relationship of existing tools
 ```mermaid
 flowchart TD
- H[Human developer] --> UI[ACC project dashboard]
- UI --> CO[Coordination and policy]
- CO --> DB[Private shared task and evidence store - option]
- CO --> HA[Human handoff]
- CO --> LA[Approved local execution adapter - optional]
- HA --> D[ChatGPT Desktop / Claude interactive]
- LA --> C[Codex SDK or Claude Agent SDK - candidates]
- D --> E[Local editor tools within authorized scope]
- C --> E
- E --> U[Unreal MCP - experimental]
- E -. gated .-> B[Blender MCP - HOLD]
- E --> W[Local SSD workspace]
- W --> V[Selected version and asset store - OPEN]
- DB --> G[Reviewed public documentation only]
+ H1[Developer 1] <--> G[GitHub: instructions, prompts, tasks, decisions]
+ H2[Developer 2] <--> G
+ H1 --> A1[Existing AI clients on PC 1]
+ H2 --> A2[Existing AI clients on PC 2]
+ A1 --> E1[Authorized local Unreal tools]
+ A2 --> E2[Authorized local Unreal tools]
+ H1 --> R[Human review and approved result references]
+ H2 --> R
+ R --> G
+ E1 --> S[Approved game asset and source store - OPEN]
+ E2 --> S
 ```
-Replicate the local execution lane per PC. The logical coordinator may initially be manual records rather than a deployed service. A private shared store is a candidate, not approved infrastructure. No network path to a raw editor endpoint from another PC.
+Arrows show human-directed information flow, not network connections or a custom execution service. Each PC retains its accounts and workspace. Optional Blender uses its regular workflow; MCP HOLD. Existing local tools may use qualified native interfaces after separate approval. No raw editor endpoint exposed between PCs.
 
-## Components and ownership
-| ID | Component | Primary responsibility | Boundary / dependency |
-|---|---|---|---|
-| AC-01 | Project dashboard | Tasks, approvals, progress, evidence, client availability | No token storage or unrestricted shell |
-| AC-02 | Project/context registry | Versioned approved project facts, requirements, context bundles | No automatic chat-history copying; private/public classification |
-| AC-03 | Identity and policy | Actor, roles, project/device scope, approval decisions | Enforce at trusted service and local execution boundary |
-| AC-04 | Task coordinator | State machine, dependencies, assignment, cancellation | Not a general agent/model engine |
-| AC-05 | Capability registry/router | Client, mode, version, supported operations and route status | Deny unknown backend or Gemini; never assume client parity |
-| AC-06 | Handoff and execution adapters | Manual transfer or supported SDK-owned session | No GUI scraping, hidden account reuse or arbitrary existing conversation takeover |
-| AC-07 | Local workspace guardian | Root mapping, instance identity, authorized operation scope, local preflight | Not a new privileged daemon by default; implementation choice OPEN |
-| AC-08 | Editor integration boundary | Existing Unreal MCP/Assistant, later qualified Blender MCP | Editor-side enforcement and OS isolation required |
-| AC-09 | Asset/version coordination | Asset IDs, ownership/locks, manifests, transfer requests | Actual binary store and lock authority OPEN |
-| AC-10 | Evidence/review | Record outcomes, provenance, independent reviewer and state diffs | Cannot mark PASS from agent completion alone |
-| AC-11 | Observability/recovery | Health, stale/unknown state, cancellation and reconciliation | Avoid confidential prompts, paths or keys in public logs |
-| AC-12 | Repository adapter | Reviewed documentation/code change proposal and ref checks | No autonomous merge or bypass; branch protection separate approval |
+| Responsibility | Existing mechanism |
+|---|---|
+| Project instructions and context | Versioned Markdown, approved context links |
+| Task ownership and progress | GitHub Issues/Projects if approved, or Markdown records |
+| AI selection | Human chooses approved client/model and scope |
+| Handoff | Copy reviewed prompt into existing client, return result references |
+| Permissions | Existing GitHub, OS and client account permissions; human approval |
+| Game source/assets | Separate approved repository/store and local SSD workspaces |
+| Verification | Reviewed diffs, manifests, tests and human sign-off |
+| Recovery | Git history, independent backups, conflict review |
 
-The components are logical responsibilities, not 12 services. Prefer a modular monolith or manual-first coordinator; avoid distributed complexity until justified. AC-03/07/08 controls must actually constrain the executing process, not merely display policy.
+These are responsibilities, not software modules. Agree task and baseline -> assign owner/reviewer -> select existing AI -> share approved prompt/context -> authorized work -> review actual changes/evidence -> update status. No automatic execution from GitHub records. Stop on unknown provider, stale baseline, missing lock or uncertain outcome. Native tools enforce permissions; documentation cannot enforce file access.
 
-## Deployment alternatives
-A: manual-first shared task records + individual existing clients, no new service. B: local application per PC plus approved private shared coordination service (recommended target candidate after identity/storage decisions). C: central execution host/cloud: defer, would increase remote access, security and asset-transfer complexity. For MVP prefer A, then test B; user has not selected a hosting model. No website required. Windows is an initial environment to investigate, not an exclusive platform mandate. WSL/VM/host distinct trust and network boundaries.
-
-## Data ownership and consistency
-Private shared metadata: project/task IDs, requirement refs, approval decisions, ownership, result/evidence references. Local data: actual drive mappings, tokens, editor instances, transient context and working files. Authoritative asset revisions live in the approved version/asset store; do not make a local replica authoritative alone. Public GitHub only reviewed non-sensitive documentation or explicitly approved code. Private collaboration data must not be stored here. See [storage policy](../policies/STORAGE_POLICY.md) and [sync specification](../specifications/SYNCHRONIZATION_SPEC.md). Central state must use revisions/compare-and-set and event IDs; offline drafts may be captured but no new shared write lease while authority is unreachable. Reconcile on reconnect. No replication of model private history or secrets.
-
-## Failure and quality
-Fail closed on unknown provider, stale approval, version drift, missing lock, unverified editor instance, lost coordinator or ambiguous mutation. Cancel stops further dispatch but is not proof of rollback. Reconcile actual side effects and restore via approved mechanisms before reassigning. Define latency, cost, disk, RPO/RTO and retention budgets before qualification. No numerical target is invented. See [contracts](../specifications/COORDINATION_CONTRACTS.md), [client strategy](CLIENT_COORDINATION_ARCHITECTURE.md), [trust boundaries](DEPLOYMENT_SECURITY_ARCHITECTURE.md) and [validation](../testing/ARCHITECTURE_VALIDATION_PLAN.md).
+See [client coordination](CLIENT_COORDINATION_ARCHITECTURE.md), [task templates](../specifications/COORDINATION_CONTRACTS.md), [trust boundaries](DEPLOYMENT_SECURITY_ARCHITECTURE.md), [storage](../policies/STORAGE_POLICY.md) and [verification](../testing/ARCHITECTURE_VALIDATION_PLAN.md).

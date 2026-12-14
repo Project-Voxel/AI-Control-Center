@@ -17,7 +17,7 @@ Documentation and planning only. No software or security settings changed. Propo
 | AUD-005 | Main unprotected | Read-only metadata and official protection options; proposed staged controls | RESEARCH COMPLETE / ACTION OPEN | Effective rules endpoint inaccessible; settings approval and RT-T06 |
 | AUD-006 | Roadmap state mismatch | Phase 02 research in progress, formal entry not approved; phase 01 active | DOC RESOLVED | Team approval and phase exit gates |
 | AUD-007 | Blender research/test status mixed | Separate documentary BLOCKED, runtime NOT TESTED, production HOLD across relevant docs | DOC RESOLVED | Full source and qualified execution |
-| AUD-008 | Architecture inventory outdated | Document current Markdown inventory separately from future conceptual modules | DOC RESOLVED | Architecture approval; no folders for unimplemented software |
+| AUD-008 | Architecture inventory outdated | Document current Markdown inventory (historical finding; prior future modules superseded) | DOC RESOLVED | Repository-only structure corrected; no ACC software folders required |
 | AUD-009 | Risk ownership and residual status missing | Added owner roles, treatment status and residual risk assessment fields for 17 existing risks; retain separate audit protection issue | DOC RESOLVED | Assign actual owners, test controls and accept residual risk |
 | AUD-010 | Source access/archival incomplete | Updated access labels, added S32–S37 and dated paraphrased evidence notes | PARTIAL / ARCHIVE OPEN | Immutable lawful source captures and direct Blender verification |
 
@@ -35,3 +35,6 @@ DOCUMENTATION: DOC RESOLVED, PARTIAL, OPEN. RESEARCH: DOCUMENTED/FULL, LIMITED/I
 
 ## Follow-up
 Obtain full upstream Blender evidence or choose manual workflow; review actual Desktop access on both PCs, storage and synchronization alternatives, governance and license. No change to security controls without explicit permission. Audit report and linked records are documentation evidence, not proof of implemented controls. Publication commit is recorded by Git history; do not invent a self-referential commit hash.
+
+## Repository-only scope (v0.3.0)
+Prior audit dispositions retained as historical evidence. Earlier application architecture superseded by [operating model](../architecture/SYSTEM_ARCHITECTURE.md). AUD-003, AUD-005 and AUD-010 remaining gates unchanged. No runtime proof or changed settings.

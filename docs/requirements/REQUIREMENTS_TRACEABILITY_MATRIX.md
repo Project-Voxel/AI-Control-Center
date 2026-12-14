@@ -43,7 +43,7 @@ Risk/test prefixes in compact cells inherit the first full prefix (e.g. AI-R01,R
 | RT-T04 | Workspace setup and independent restore | Two configurable roots; pinned dependencies; restore known files from independent backup, matching manifest; approved RPO/RTO measured |
 | RT-T05 | Storage transfer and failure recovery | Synthetic new/changed/locked binary, stale baseline, low disk, interrupted copy, checksum mismatch, offline conflict, denied permission; preserve prior valid state and record recovery |
 | RT-T06 | Reviewed repository change and protection | After explicit settings approval, demonstrate PR review path; unauthorized direct update, force push and branch deletion prevented using safe dedicated test fixture; retain review and rules evidence |
-| RT-T07 | Provider and SDK compatibility | Approved identity, version, cost cap, client/SDK lifecycle, transport negotiation and unsupported operation rejection; never require paid access before approval |
+| RT-T07 | Existing AI client compatibility | Approved identity, version, cost cap, existing client lifecycle and supported transport; refuse unsupported operations and never require paid access before approval |
 | RT-T08 | Asset reproducibility and provenance | Approved versions, license, source/export/import manifest, units and dependencies; reproducible round trip; preserve binary conflict and previous version |
 
 ## Evidence register contract
@@ -57,3 +57,6 @@ Update links when requirements, risks, cases or decisions change. Require a huma
 
 ## Architecture qualification refinement
 [Architecture plan](../testing/ARCHITECTURE_VALIDATION_PLAN.md) adds A-T01–A-T16 proposed linked subcases across R-01–R-15; see [system architecture](../architecture/SYSTEM_ARCHITECTURE.md) and [contracts](../specifications/COORDINATION_CONTRACTS.md). Existing 15 requirement rows and 8 supplemental cases unchanged; no requirement accepted. All execution NOT TESTED, Blender prerequisite BLOCKED.
+
+## Repository-only scope (v0.3.0)
+All 15 original requirement rows retained. R-09 is manual AI-client selection, R-07 is reviewed GitHub/approved private records, and R-10 uses existing permission controls and human review. A-T01–A-T16 qualify human coordination and existing tools, not an ACC application. No custom SDK adapter, service, database or automated router is a requirement. All operational acceptance OPEN, execution NOT TESTED; Blender source BLOCKED.

@@ -2,7 +2,13 @@
 
 Records documentation changes; no software release exists. Dates and versions refer to the concept baseline unless otherwise specified.
 
-## Unreleased — coordination architecture v1.0-draft (2026-12-14)
+## Concept v0.3.0 — repository-only scope correction (2026-12-14)
+- User confirmed ACC is a GitHub coordination repository, not a standalone program.
+- Superseded application architecture, software roadmap, dashboard, SDK adapters, hosting, database and installation/updates design.
+- Revised all 39 documents, including human task templates and specialist prompts. Preserve original requirements and historical research/test IDs. No files deleted; previous baseline a0c53af56af7b2a943f6cc6c8130fac89b367bc86692089ed1deab948881be26.
+- No software, workflows, settings, installations or runtime tests changed.
+
+## Historical — superseded application-oriented coordination architecture v1.0-draft (2026-12-14)
 - Added six architecture, contract, decision and qualification documents for existing AI client reuse.
 - Defined 12 logical components, manual-first handoff and conditional SDK adapters, trust zones, task lifecycle and 16 planned architecture subcases.
 - Extended sources S43–S46; preserved 15 requirements and existing risk/test IDs. No stack, hosting, storage, provider or implementation approved.

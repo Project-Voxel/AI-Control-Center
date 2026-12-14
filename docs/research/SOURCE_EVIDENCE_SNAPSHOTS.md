@@ -50,3 +50,6 @@ These are dated, version-aware **paraphrased research notes**, not full webpage 
 | S42 | FULL | Desktop-only marketplace label and underlying authorization requirements |
 
 These are paraphrased notes, not immutable source archives. No exact installation, account, version or release verified. No software or package downloaded or executed.
+
+## Repository-only scope (v0.3.0)
+Preserve dated paraphrased vendor evidence, including SDK/app-server references, only as research. No ACC application or SDK wrapper planned. No new source snapshots or access verification in this revision.

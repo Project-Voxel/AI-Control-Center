@@ -33,9 +33,12 @@ GitHub documents branch rulesets and classic protected branches for public repos
 1. Owners approve target, reviewer availability, merge strategy, bypass and recovery. Confirm organization inheritance and permissions through authorized admin review.
 2. Save/read current settings and obtain explicit separate authorization for configuration. Validate policy on an approved disposable repository or safe test branch before main enforcement.
 3. After future approval, configure minimum protection and verify PR/review, denial of unapproved updates and blocked destructive branch operations without attempting destructive operations on main. Keep evidence private where necessary.
-4. Add required CI checks only after approved workflows are implemented, names are stable and actual check results are available. Review exceptions and access periodically.
+4. Required checks are optional and only relevant to separately approved existing documentation checks; no ACC build/release CI planned. Do not require nonexistent checks. Review exceptions and access periodically.
 
 Acceptance: RT-T06 and repository owner sign-off; current status OPEN / NOT IMPLEMENTED. Protection review is complete for accessible metadata; effective rules endpoint and organization-wide settings remain unverified. AUD-005 documented, operational remediation OPEN and not authorized.
 
 ## Sources
 [S35–S37] in [source register](../research/SOURCE_REGISTER.md); [source evidence notes](../research/SOURCE_EVIDENCE_SNAPSHOTS.md). See [requirements matrix](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md) and [security policy](../../SECURITY.md).
+
+## Repository-only scope (v0.3.0)
+Protection concerns reviewed documentation and coordination records, not an ACC software release. No security settings changed; prior observed metadata is dated evidence, not a fresh full organization audit.
