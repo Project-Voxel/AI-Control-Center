@@ -47,6 +47,13 @@ AI Control Center is intended to help a team of human developers coordinate AI t
 - [Integration risks](docs/research/INTEGRATION_RISKS.md)
 - [Planned validation cases](docs/testing/AI_INTEGRATION_VALIDATION_PLAN.md)
 
+## Audit remediation and traceability
+
+- [Requirements traceability matrix](docs/requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md)
+- [Audit remediation register](docs/governance/AUDIT_REMEDIATION_REGISTER.md)
+- [Repository protection review](docs/governance/REPOSITORY_PROTECTION_REVIEW.md)
+- [Dated source evidence notes](docs/research/SOURCE_EVIDENCE_SNAPSHOTS.md)
+
 ## Public repository boundary
 
 This repository is public. Do not commit credentials, private conversations, personal data, proprietary game assets, private machine paths or confidential project information. The actual game and its data may use a separate restricted workspace, subject to team approval.

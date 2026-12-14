@@ -8,9 +8,11 @@ Design and planning only. Proposed controls are not implemented or verified. Tea
 | Integration | State | Boundary |
 |---|---|---|
 | Unreal native AI / Assistant | Intended; UE 5.9 documentary evidence | Use selected engine's documented capability where suitable |
-| Unreal MCP | Official UE 5.9 documented; not tested | Local unauthenticated endpoint; version and tool scope must be validated |
+| Unreal MCP | Official UE 5.9 documented; entire feature Experimental; NOT TESTED | Local unauthenticated endpoint; version and scope validation required |
 | Blender native AI / add-ons / MCP | Lab MCP Released; conditional, INDEX evidence | Minimum Blender 5.1; separate components; execution HOLD pending exact release and containment |
-| OpenAI / ChatGPT / Codex | Candidate | Confirm account/API access, terms, tool permissions and cost |
+| ChatGPT Desktop local MCP | Documented candidate; NOT TESTED | STDIO/Streamable HTTP; shared Codex config; confirm local execution and eligibility |
+| ChatGPT Web / Work Cloud | Documented candidate; NOT TESTED | Remote plugins/tunnel or supported local computer access; verify exact surface and policy |
+| OpenAI API / Codex | Candidate | Separate API access/billing where applicable; confirm terms, permissions, costs |
 | Anthropic / Claude / Claude Code | Candidate | Same validation |
 | Local AI | Optional | Assess hardware, security, model licenses and quality |
 | Gemini | Excluded | No model, route, fallback or indirect integration |
@@ -27,7 +29,10 @@ Discover approved capability; classify task and data; check actor and scope; sel
 Unsupported version, unavailable API, denied scope, timeout, malformed output and prompt-injection attempts must fail safely. Verify read-only operation before any write, isolated sandbox before production, then reversible edits and independent review. Planned tests: capability registry accuracy; no Gemini fallback; denied write; malformed response; context isolation; native editor proof; rollback; cost limits. Record official sources and evidence in future compatibility records.
 
 ## Research checkpoint
-See [feasibility report](../research/AI_FEASIBILITY_REPORT.md), [source register](../research/SOURCE_REGISTER.md), [risks](../research/INTEGRATION_RISKS.md) and [validation plan](../testing/AI_INTEGRATION_VALIDATION_PLAN.md). All integrations remain unapproved and NOT TESTED. Blender Lab full-text review remains OPEN and production use HOLD; no direct or indirect Gemini routing permitted. Prefer native editor integration and local agents; do not expose unauthenticated endpoints. Account/plan eligibility and exact installed versions remain unverified.
+See [feasibility report](../research/AI_FEASIBILITY_REPORT.md), [source register](../research/SOURCE_REGISTER.md), [risks](../research/INTEGRATION_RISKS.md) and [validation plan](../testing/AI_INTEGRATION_VALIDATION_PLAN.md). All integrations remain unapproved and NOT TESTED. Blender Lab full-source prerequisite remains BLOCKED, runtime NOT TESTED and execution/production HOLD; no direct or indirect Gemini routing permitted. Prefer native editor integration and local agents; do not expose unauthenticated endpoints. Account/plan eligibility and exact installed versions remain unverified.
 
 ## Blender follow-up
 [Extended research](../research/BLENDER_LAB_MCP_RESEARCH.md) and [safety plan](../testing/BLENDER_MCP_SAFETY_PLAN.md) establish proposed qualification gates. Do not treat the upstream weak sandbox as a security boundary or expose the bridge remotely. No install or connection approved. Exact package versions and actual client compatibility remain OPEN.
+
+## Audit integration boundary
+Treat Unreal MCP as Experimental overall. ChatGPT Desktop may use local MCP; Web does not inherit local configuration and hosted Work has separate execution/permissions. No client-side approval substitutes for server-side authorization or OS isolation. No local or remote route is authorized by this specification. See [AI feasibility](../research/AI_FEASIBILITY_REPORT.md), [source evidence](../research/SOURCE_EVIDENCE_SNAPSHOTS.md) and [RT-T03](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md). Verify unknown provider routes fail closed; Gemini remains excluded.

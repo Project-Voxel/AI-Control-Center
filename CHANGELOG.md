@@ -2,6 +2,12 @@
 
 Records documentation changes; no software release exists. Dates and versions refer to the concept baseline unless otherwise specified.
 
+## Unreleased — audit remediation (2026-12-14)
+- Addressed AUD-001–AUD-010: seven documentation resolutions; Blender full-source review BLOCKED; repository protection action OPEN; source archival PARTIAL.
+- Added requirements traceability, protection review, dated source evidence and audit register.
+- Clarified ChatGPT Desktop local MCP, experimental Unreal MCP, roadmap and evidence states; updated risk ownership proposals and 8 supplemental test cases.
+- No software, runtime tests or repository security settings changed.
+
 ## Unreleased — Blender Lab MCP extended research (2026-12-14)
 - Added extended official-index evidence report and Blender-specific safety qualification plan.
 - Recorded Released designation, latest indexed v1.0.3, minimum Blender 5.1, version discrepancies and upstream weak-sandbox limitations.

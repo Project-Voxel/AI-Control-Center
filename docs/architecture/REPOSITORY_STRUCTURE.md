@@ -1,6 +1,6 @@
 # Repository Architecture v0.2.3
 
-Status: proposed structure, not implementation.
+Status: proposed structure, not implementation. Documentation inventory updated 2026-12-14 (audit remediation revision 1.1); concept baseline unchanged.
 
 ```text
 AI-Control-Center/
@@ -55,3 +55,49 @@ The diagram is logical, not a hosting or network design. A local agent, shared s
 
 ## Validation gates
 Verify editor/API capability and version compatibility, permission scope, reproducibility, binary asset locking, recovery from conflicts and backup restore before enabling writes. Establish licenses, tests, and an approved deployment architecture before implementation.
+
+## Current documentation-only repository after audit remediation
+This inventory is separate from the proposed module layout above. 31 Markdown files; no software modules or workflows. The original logical topology remains a proposal. Capitalized future Tests/ is distinct from current docs/testing/ planning documents; settle naming before implementation.
+
+```text
+AI-Control-Center/
+├── AGENTS.md
+├── CHANGELOG.md
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── README.md
+├── SECURITY.md
+├── SUPPORT.md
+└── docs/
+    ├── CURRENT_WORK_PLAN.md
+    ├── MASTER_PROMPT.md
+    ├── PROJECT_STATUS.md
+    ├── ROADMAP.md
+    ├── architecture/REPOSITORY_STRUCTURE.md
+    ├── concept/MASTER_CONCEPT.md
+    ├── governance/
+    │   ├── AUDIT_REMEDIATION_REGISTER.md
+    │   ├── LICENSE_DECISION.md
+    │   └── REPOSITORY_PROTECTION_REVIEW.md
+    ├── policies/STORAGE_POLICY.md
+    ├── requirements/
+    │   ├── PROJECT_REQUIREMENTS.md
+    │   ├── PROJECT_SCOPE.md
+    │   └── REQUIREMENTS_TRACEABILITY_MATRIX.md
+    ├── research/
+    │   ├── AI_FEASIBILITY_REPORT.md
+    │   ├── BLENDER_LAB_MCP_RESEARCH.md
+    │   ├── INTEGRATION_RISKS.md
+    │   ├── SOURCE_EVIDENCE_SNAPSHOTS.md
+    │   └── SOURCE_REGISTER.md
+    ├── specifications/
+    │   ├── AI_INTEGRATION_SPEC.md
+    │   ├── ASSET_PIPELINE.md
+    │   ├── COLLABORATION_SPEC.md
+    │   └── SYNCHRONIZATION_SPEC.md
+    └── testing/
+        ├── AI_INTEGRATION_VALIDATION_PLAN.md
+        └── BLENDER_MCP_SAFETY_PLAN.md
+```
+
+Local-first candidate routes now include ChatGPT Desktop MCP as well as Codex/Claude Code; Web and Work Cloud have distinct connectivity/policies. Unreal MCP is Experimental, not an authenticated remote service. Blender remains isolated-test HOLD. See [AI feasibility](../research/AI_FEASIBILITY_REPORT.md) and [traceability](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md).

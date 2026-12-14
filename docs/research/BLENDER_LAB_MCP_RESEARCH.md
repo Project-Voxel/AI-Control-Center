@@ -24,7 +24,7 @@ The differing version values are a discrepancy in indexed evidence, potentially 
 ## Architecture
 Official project README [S06] describes a separate Python MCP process and Blender add-on connected by TCP; the client launches the MCP process via STDIO. The local LLM guide [S27] also documents an HTTP transport option. The add-on manifest declares network use; upstream server source excerpt [S25] shows a localhost default and processing of code-bearing requests. The README describes configurable bind settings, optional auto-start, timeouts and interactive deferred responses; background execution differs. Exact bind behavior, authentication, process trust and network confinement are not proven. Do not rely on loopback alone as an authorization boundary.
 
-Logical flow: approved AI client -> local MCP process -> local Blender add-on -> Blender Python API. Candidate clients are Codex and Claude Code (not tested with this server). ChatGPT direct local connectivity is not presumed. No cloud bridge, remote connection or provider selection authorized. Each team member retains their own identity and workspace; shared asset storage stays outside the experimental execution boundary.
+Logical flow: approved AI client -> local MCP process -> local Blender add-on -> Blender Python API. Candidate clients are Codex and Claude Code (not tested with this server). ChatGPT Desktop local STDIO/HTTP capability is documented [S32,S33]; compatibility with this Blender server and its effective containment remain NOT TESTED. Web and Work Cloud routes differ; do not expose the Blender bridge. No cloud bridge, remote connection or provider selection authorized. Each team member retains their own identity and workspace; shared asset storage stays outside the experimental execution boundary.
 
 ## Capability inventory
 Source S24 lists the following categories; all are DOCUMENTED via INDEX, NOT TESTED locally. Exact tool names and schemas must be enumerated from the chosen release after authorization.
@@ -53,3 +53,6 @@ Manual Blender use remains a provisional, separate option and is not blocked by 
 
 ## Remaining evidence gaps
 Full direct upstream documentation and exact tag source; full release commit hash and asset checksums/signatures; actual manifests within downloaded packages; comprehensive review of bridge authentication, request validation, execution, dependencies and privacy; chosen Blender and client versions; installed OS and VM capability; compatibility, isolation and recovery tests on both PCs; approved licenses, budgets and data-handling rules. Do not mark any of these verified from this report.
+
+## Audit follow-up — 2026-12-14
+Repeated direct retrieval of S04, S20, S21 and S29 failed; release/manifest index evidence remains limited. The full-source prerequisite AI-T13/B-T01 is BLOCKED, runtime cases NOT TESTED, execution/production HOLD. Do not equate these states or upgrade historical index evidence to full retrieval. See [source evidence notes](SOURCE_EVIDENCE_SNAPSHOTS.md) and [audit register](../governance/AUDIT_REMEDIATION_REGISTER.md).

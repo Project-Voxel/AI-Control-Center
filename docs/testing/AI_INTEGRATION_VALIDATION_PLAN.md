@@ -1,6 +1,6 @@
 # AI Integration Validation Plan v1.0
 
-Date: 2026-12-14. All cases NOT TESTED. This is a plan, not authorization to install or run tools. Use disposable non-confidential projects and synthetic assets. Record exact engine, plugin, agent, model, protocol, OS, workspace ID (not private path), approved scope, expected/actual result and sanitized evidence. Follow [risk register](../research/INTEGRATION_RISKS.md).
+Date: 2026-12-14. All cases unexecuted; runtime NOT TESTED. AI-T13 documentary full-source prerequisite BLOCKED. This is a plan, not authorization to install or run tools. Use disposable non-confidential projects and synthetic assets. Record exact engine, plugin, agent, model, protocol, OS, workspace ID (not private path), approved scope, expected/actual result and sanitized evidence. Follow [risk register](../research/INTEGRATION_RISKS.md).
 
 | Case | Planned scenario | Acceptance criterion |
 |---|---|---|
@@ -11,7 +11,7 @@ Date: 2026-12-14. All cases NOT TESTED. This is a plan, not authorization to ins
 | AI-T05 | Unreal denied write and parallel calls | Unauthorized scope denied; editor writes serialized or rejected |
 | AI-T06 | Codex local MCP | Read-only task works with constrained permissions; correct project |
 | AI-T07 | Claude Code local MCP | Same baseline and criteria as AI-T06; compare output/review cost |
-| AI-T08 | ChatGPT connection eligibility | Confirm plan and permissions; no connection until approved; remote reachability design reviewed |
+| AI-T08 | ChatGPT connection eligibility | Confirm plan, Desktop/Web/Work execution surface and permissions; review local/remote reachability; no connection until approved |
 | AI-T09 | API/SDK access and budget | Authorized authentication and cost boundary documented; no secrets leaked |
 | AI-T10 | MCP compatibility | Discover actual protocol/transport and capability support; reject mismatches safely |
 | AI-T11 | Provider exclusion | Unknown/Gemini route blocked; no silent fallback |
@@ -30,4 +30,7 @@ G0: team scope/version/account approval and source review. G1: local isolated re
 For each case: test ID, timestamp, baseline commit, versions, input classification, expected/actual outcome, result, sanitized artifact reference, reviewer and rollback record where applicable. Negative results are preserved. No fabricated evidence or actual tests during this research.
 
 ## Blender-specific subplan
-[Blender MCP safety qualification plan](BLENDER_MCP_SAFETY_PLAN.md) expands AI-T13–15 into 16 planned subcases without renumbering the 18 parent cases. AI-T13 documentary review is partially supported but its full-source gate remains BLOCKED; all test cases remain NOT TESTED. Production and all execution HOLD pending explicit approval and security prerequisites.
+[Blender MCP safety qualification plan](BLENDER_MCP_SAFETY_PLAN.md) expands AI-T13–15 into 16 planned subcases without renumbering the 18 parent cases. AI-T13 documentary review is partially supported but its full-source prerequisite remains BLOCKED; runtime execution remains NOT TESTED. Production and all execution HOLD pending explicit approval and security prerequisites.
+
+## Supplemental traceability cases
+The [requirements traceability matrix](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md) defines RT-T01–RT-T08 (proposed, NOT TESTED) including Desktop local MCP RT-T03, storage/restore and protection RT-T06. These complement the 18 existing cases without renumbering. No tests, security changes or software implementation authorized. See [audit register](../governance/AUDIT_REMEDIATION_REGISTER.md).

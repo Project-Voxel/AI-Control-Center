@@ -19,7 +19,7 @@ Assume generated code can exercise the Blender process's permissions. Do not tru
 Do not proceed past a failed or blocked gate. Approval for a test is not approval for production. If reliable isolation or a genuinely constrained tool boundary cannot be demonstrated, continue manual Blender workflows.
 
 ## Planned test cases
-All below NOT TESTED (B-T01 prerequisite currently BLOCKED). Use harmless synthetic fixtures; do not access real secrets, production systems or deliberately exploit other systems.
+All cases unexecuted; B-T01 documentary prerequisite BLOCKED; runtime NOT TESTED. Use harmless synthetic fixtures; do not access real secrets, production systems or deliberately exploit other systems.
 | ID | Parent | Scenario | Acceptance evidence |
 |---|---|---|---|
 | B-T01 | AI-T13 | Exact release and upstream source review | Full tag/commit, manifest alignment, trusted artifact provenance and dependency versions |
@@ -44,3 +44,6 @@ Record case ID, environment/version identifiers, selected release and dependency
 
 ## Production prerequisites
 Independent security review and actual proof of containment, permission enforcement, asset provenance, conflict recovery and backup restore; team-approved exact versions, account rights, license and data policy. Explicit approval required. Current disposition: HOLD.
+
+## Audit status and client extension
+B-G0 and B-T01 source prerequisite remain BLOCKED after direct retrieval retries. B-G1–B-G4 and execution tests NOT TESTED; B-G5 and all execution/production HOLD. Desktop local MCP is an additional candidate under B-T07/B-T14 and RT-T03 of [traceability](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md); compatibility and containment must be demonstrated separately for each approved client. Do not connect any client or perform tests under this document update.

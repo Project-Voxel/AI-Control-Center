@@ -27,3 +27,6 @@ Read [AGENTS.md](../AGENTS.md), [Master Concept](concept/MASTER_CONCEPT.md), [Re
 
 ## Evidence model
 Use DESIGNED, IMPLEMENTED, PASS, FAIL, BLOCKED, NOT TESTED and OPEN with concrete artifacts/ref identifiers. Record negative results; do not infer runtime success from documentation or a commit. A task is complete only against its agreed acceptance criteria.
+
+## Audit and traceability discipline
+Consult [requirements matrix](requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md) and [audit register](governance/AUDIT_REMEDIATION_REGISTER.md). Maintain independent research, execution and approval states. A documentary BLOCKED source prerequisite does not imply a failed runtime test. Mark unexecuted tests NOT TESTED and unapproved operations HOLD. Proposed risk owners are not assigned humans. No security setting changes without explicit approval.

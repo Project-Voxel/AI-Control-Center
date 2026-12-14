@@ -1,28 +1,28 @@
-# Source Register — AI Feasibility v1.1
+# Source Register — AI Feasibility v1.2
 
 Access date: 2026-12-14. Official publisher material only. URLs are citations for documentary evidence, not proof of installation. FULL = page retrieved; INDEX = official search-index excerpt retrieved, full page not verified. Vendor pages may change; revalidate before approval.
 
 | ID | Publisher / source | Access | Evidence scope |
 |---|---|---|---|
-| S01 | Epic, [Unreal MCP in Unreal Editor](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor) | FULL | UE 5.9 panel/client, local endpoint, no auth, tool registry and serialization |
+| S01 | Epic, [Unreal MCP in Unreal Editor](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor) | FULL | UE 5.9 entire feature Experimental; panel/client, local endpoint, no auth, serialization |
 | S02 | Epic, [UE 5.9 release notes](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes) | FULL | Experimental external ACP agents, toolsets, UI, Fab, Insights, Python |
-| S03 | Epic, [Python with AI agents](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-python-with-ai-agents-in-unreal-engine) | INDEX | Python editor scripting/toolsets |
+| S03 | Epic, [Python with AI agents](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-python-with-ai-agents-in-unreal-engine) | FULL; re-opened 2026-12-14 | Python editor scripting/toolsets |
 | S04 | Blender, [Lab MCP server](https://www.blender.org/lab/mcp-server/) | INDEX; direct retrieval failed | Add-on and explicit unrestricted code/data risk |
 | S05 | Blender, [Blender Lab](https://www.blender.org/lab/) | INDEX; direct retrieval failed | Lab listing labels MCP Released; general Lab roadmap caveat |
 | S06 | Blender, [official Lab MCP repository](https://projects.blender.org/lab/blender_mcp) | INDEX; direct retrieval failed | Upstream project identity |
 | S07 | Blender, [Lab MCP server source directory](https://projects.blender.org/lab/blender_mcp/src/branch/main/mcp) | INDEX | Arbitrary Python execution; no safety claim |
 | S08 | Blender Foundation, [AI policies, May 1 2026](https://www.blender.org/news/upcoming-blender-development-fund-and-ai-policies/) | INDEX; direct retrieval failed | No generative core functionality planned in statement |
 | S09 | Blender forum, [AI-enabled feature guidelines, June 2 2026](https://forum.blender.org/t/guidelines-for-ai-enabled-features/45354/1) | INDEX | Design guidance against generative art/mesh features; not a release guarantee |
-| S10 | OpenAI, [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) | FULL | Remote endpoint/tunnel, plan and workspace policy, authorization and risk |
-| S11 | OpenAI, [MCP servers in API](https://developers.openai.com/api/docs/guides/tools-connectors-mcp) | INDEX | Remote MCP calls, explicit approvals |
+| S10 | OpenAI, [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) | FULL | Remote custom MCP/tunnel; distinct from Desktop local executor; account/workspace policy |
+| S11 | OpenAI, [MCP servers in API](https://developers.openai.com/api/docs/guides/tools-connectors-mcp) | FULL; re-opened 2026-12-14 | Remote MCP or supported secure tunnel, explicit approvals |
 | S12 | OpenAI, [Codex MCP](https://learn.chatgpt.com/docs/extend/mcp?surface=cli) | FULL | Local/remote environments, stdio and Streamable HTTP |
 | S13 | OpenAI, [Codex SDK](https://learn.chatgpt.com/docs/codex-sdk) | FULL | TypeScript SDK, app server, removed codex mcp-server command |
-| S14 | Anthropic, [Claude platform features](https://platform.claude.com/docs/en/build-with-claude/overview) | INDEX | API/agent features and permission policies |
+| S14 | Anthropic, [Claude platform features](https://platform.claude.com/docs/en/build-with-claude/overview) | FULL; re-opened 2026-12-14 | API/agent features and permission policies |
 | S15 | Anthropic, [Claude Code MCP](https://code.claude.com/docs/en/mcp) | FULL | MCP and project workspace trust |
 | S16 | Anthropic, [Claude Code permissions](https://code.claude.com/docs/en/permissions) | FULL | Permission model |
 | S17 | Anthropic, [Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) | FULL | Python/TypeScript, tools, permissions and authentication restrictions |
 | S18 | MCP project, [2026-07-28 specification release](https://blog.modelcontextprotocol.io/posts/2026-07-28/) | FULL (release summary) | Protocol evolution, stateless core, authorization, deprecations |
-| S19 | OpenAI, [ChatGPT and API billing](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform) | INDEX | Separate billing |
+| S19 | OpenAI, [ChatGPT and API billing](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform) | FULL; re-opened 2026-12-14 | Separate billing |
 
 ## Blender extended evidence — 2026-12-14
 All entries below are INDEX, even when detailed code was returned. Repeated direct retrieval failed for key pages; no live source checkout or package download was made.
@@ -45,3 +45,15 @@ S04–S09 were revisited through official indexed content. The richer excerpts c
 
 ## Evidence limitations
 Full Blender Lab and Foundation pages were inaccessible through the research interface; indexed official excerpts support limited findings only. No source was independently archived, no exact installed component versions were observed, and no accounts, tools or runtime environments were connected. The MCP release summary is not a full conformance audit. Verify actual protocol versions supported by each client/server rather than assuming all implement the July 2026 revision. Recheck terms, commercial eligibility and source freshness at the next gate.
+
+## Audit additions — 2026-12-14
+| ID | Official source | Access | Evidence scope |
+|---|---|---|---|
+| S32 | [ChatGPT Learn MCP](https://learn.chatgpt.com/docs/extend/mcp) | FULL | Desktop STDIO/Streamable HTTP, shared Codex config, Web/Work distinction |
+| S33 | [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) | FULL | Local plugin execution on Desktop and account/surface boundaries |
+| S34 | [Desktop-only plugins](https://developers.openai.com/plugins/deploy/desktop-only) | FULL | Local plugin public submission restrictions; different from local configuration |
+| S35 | [GitHub available rules for rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets) | FULL | Public repository eligibility, review, force push, deletion, bypass |
+| S36 | [GitHub about protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) | FULL | Classic branch protection and admin bypass |
+| S37 | [GitHub about rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) | INDEX | Ruleset scope, layering and eligibility |
+
+S03, S11, S14 and S19 upgraded to FULL after direct retrieval. The original 13 non-Blender pages were re-opened in this remediation; S18 is the release summary, not the whole specification. S04, S20, S21, S29 direct retries remain blocked. Other Blender entries retain historical INDEX evidence. See [dated source evidence notes](SOURCE_EVIDENCE_SNAPSHOTS.md) for scope and immutable archive gap. These notes are not original-page archives or source hashes. 37 registered source entries; no runtime qualification.

@@ -17,8 +17,19 @@ Concept baseline: v0.2.3 | 2026-12-14
 | License decision | OPEN |
 | AI feasibility research | DOCUMENTED — initial review; Blender release, manifests and security source reviewed via official index; full access limited |
 | Blender MCP production use | HOLD — isolation and exact release qualification unproven |
+| Phase 01 | ACTIVE — concept and requirements |
+| Phase 02 | RESEARCH IN PROGRESS — formal entry not approved |
+| Unreal MCP | DOCUMENTED / EXPERIMENTAL — runtime NOT TESTED |
+| ChatGPT Desktop local MCP | DOCUMENTED — actual account and client NOT TESTED |
+| Blender full-source prerequisite | BLOCKED — AI-T13 / B-T01 |
+| Audit remediation | 10 addressed; 7 DOC RESOLVED, 1 BLOCKED, 1 research complete/action OPEN, 1 PARTIAL |
+| Repository protection | OPEN — reviewed; no settings changed |
+| Immutable source archival | OPEN — dated evidence notes recorded |
+| Requirements acceptance | OPEN — 15 mapped; none accepted |
 | Integration qualification | OPEN — all runtime cases NOT TESTED |
 | Software implementation | NOT STARTED |
 | Technical integration tests | NOT TESTED |
 
 Documentation only. No operational claims. Public repository; confidential project data must remain outside it. Read the master concept and architecture for current scope.
+
+See [audit register](governance/AUDIT_REMEDIATION_REGISTER.md) and [requirements traceability](requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md). All 18 parent AI cases, 16 Blender subcases and 8 supplemental cases are unexecuted. AI-T13/B-T01 documentary prerequisite BLOCKED, Blender execution/production HOLD.

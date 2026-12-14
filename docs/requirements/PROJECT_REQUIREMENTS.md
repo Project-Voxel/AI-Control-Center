@@ -30,3 +30,6 @@ Security: least privilege, scoped credentials, explicit data classification and 
 
 ## Requirement lifecycle
 Record owner (role until assigned), status, rationale, acceptance case and evidence in each revision. Changes to confirmed requirements require team approval and traceability. The minimum viable product is not yet approved. See [Scope](PROJECT_SCOPE.md) and [Roadmap](../ROADMAP.md).
+
+## Audit traceability checkpoint
+The [central traceability matrix](REQUIREMENTS_TRACEABILITY_MATRIX.md) maps all 15 existing IDs to specifications, risks, planned verification and required evidence. No wording or approval state has been changed. Proposed owner roles require assignment; all requirement acceptance remains OPEN and runtime validation NOT TESTED.

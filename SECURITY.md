@@ -18,3 +18,6 @@ Human review for destructive/sensitive actions; approved write roots; path valid
 
 ## Incident handling
 Stop affected operation, preserve relevant evidence privately, notify maintainers, revoke/rotate compromised credentials through authorized channels, assess exposure, recover from trusted state, document lessons and verify fixes. Never claim remediation without evidence.
+
+## Repository protection checkpoint
+[Read-only protection review](docs/governance/REPOSITORY_PROTECTION_REVIEW.md): main protection disabled, ruleset query including parents empty, effective branch rules endpoint inaccessible. Proposed controls are not active. Separate approval required before settings changes. Treat Unreal MCP as experimental and unauthenticated; Blender code execution remains HOLD pending full review and isolation. Desktop local MCP transport does not itself enforce editor-side safety.

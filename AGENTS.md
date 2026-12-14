@@ -10,3 +10,5 @@ Read README.md, docs/concept/MASTER_CONCEPT.md, docs/PROJECT_STATUS.md, docs/CUR
 - Respect task ownership, avoid overwriting concurrent changes, and use human review for destructive operations.
 - Distinguish designed, implemented, tested and verified work. Record blockers, assumptions and decisions; never fabricate evidence.
 - Keep documentation consistent and avoid unnecessary placeholder directories.
+
+- Read docs/requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md and docs/governance/AUDIT_REMEDIATION_REGISTER.md for affected requirements and unresolved findings. Separate source-review, execution and approval states. Do not modify security settings without explicit authorization.
