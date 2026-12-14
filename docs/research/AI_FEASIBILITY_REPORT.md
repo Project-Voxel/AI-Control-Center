@@ -1,4 +1,4 @@
-# AI Integration Feasibility Report v1.0
+# AI Integration Feasibility Report v1.1
 
 **Date:** 2026-12-14 | **Baseline:** concept v0.2.3 | **Status:** documentary research, partial source access; all runtime tests NOT TESTED.
 **Starting checkpoint:** b02a27480f0118d0b3eef6ac6b24510e09f0744e09382e43d91832d08a9007c4
@@ -15,7 +15,7 @@ Evidence labels: DOCUMENTED = official documentation supports the claim; LIMITED
 | Unreal MCP, UE 5.9 | Registered C++/Python tools and resources; external MCP clients; per-editor configuration | No prompts support; local endpoint lacks authentication; serialized game-thread calls [S01] | Primary local candidate |
 | Unreal 5.9 experimental toolsets | World Partition, Data Layers, source control, input, navigation, UI tools, Fab and profiling capabilities | Exact operations depend on plugins, version, permissions; Fab rights and costs require review [S02] | Evaluate individual toolsets, not all by default |
 | Unreal Python | Editor automation and extensible tools | Expanded scripting experimental in 5.9; not a runtime game scripting commitment [S01,S02,S03] | Use only where native tools insufficient |
-| Blender Lab MCP | Indexed official Lab material describes add-on and execution of AI-generated Python | LIMITED source access; arbitrary code can remove or disclose data; Lab work has no promised release timeline [S04–S07] | Research only; production HOLD |
+| Blender Lab MCP | Indexed official Lab material describes add-on and execution of AI-generated Python | Released per Lab listing; v1.0.3 latest indexed release; arbitrary code can remove or disclose data; exact tag and full source remain unverified [S04–S07,S20,S29] | Research only; production HOLD |
 | Blender core AI | May 2026 Foundation statement and June guidelines indicate no planned generative art/mesh functionality | LIMITED; do not generalize to all AI/ML features or third-party add-ons [S08,S09] | Manual asset workflow remains viable |
 | ChatGPT | Custom MCP plugin workflow, remote endpoint or supported secure tunnel | Local server not directly accessible; account/workspace eligibility and permissions apply; not a generic API session [S10] | Human planning/review first; custom connection conditional |
 | OpenAI Responses API | Remote MCP tools and configurable approval [S11] | API credentials, cost, data handling and reachable endpoint needed; no direct access to desktop loopback | Optional service adapter |
@@ -40,3 +40,6 @@ ChatGPT/API billing is separate [S19]; verify actual per-user entitlements befor
 
 ## Open decisions and next gate
 Select exact UE and Blender versions; confirm native Assistant backend/routing excludes Gemini or disable the unverified route; choose initial Codex or Claude Code candidate; agree workspace identities, asset store and backup; define approved tool subset and test dataset. Blender source pages failed direct retrieval, so full-text validation, release/add-on compatibility and safety remain OPEN. See validation plan. No runtime gate is passed.
+
+## Blender research update — v1.1
+See [extended Blender report](BLENDER_LAB_MCP_RESEARCH.md) and [safety qualification plan](../testing/BLENDER_MCP_SAFETY_PLAN.md). Minimum Blender 5.1, separate add-on/server/client, upstream Python execution warnings and weak-sandbox limitations are supported by official indexed content. Source version discrepancy requires actual package validation. Production HOLD unchanged; no runtime qualification.

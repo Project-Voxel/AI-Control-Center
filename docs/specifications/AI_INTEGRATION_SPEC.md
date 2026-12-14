@@ -9,7 +9,7 @@ Design and planning only. Proposed controls are not implemented or verified. Tea
 |---|---|---|
 | Unreal native AI / Assistant | Intended; UE 5.9 documentary evidence | Use selected engine's documented capability where suitable |
 | Unreal MCP | Official UE 5.9 documented; not tested | Local unauthenticated endpoint; version and tool scope must be validated |
-| Blender native AI / add-ons / MCP | Conditional | Only evaluate if available and compatible |
+| Blender native AI / add-ons / MCP | Lab MCP Released; conditional, INDEX evidence | Minimum Blender 5.1; separate components; execution HOLD pending exact release and containment |
 | OpenAI / ChatGPT / Codex | Candidate | Confirm account/API access, terms, tool permissions and cost |
 | Anthropic / Claude / Claude Code | Candidate | Same validation |
 | Local AI | Optional | Assess hardware, security, model licenses and quality |
@@ -28,3 +28,6 @@ Unsupported version, unavailable API, denied scope, timeout, malformed output an
 
 ## Research checkpoint
 See [feasibility report](../research/AI_FEASIBILITY_REPORT.md), [source register](../research/SOURCE_REGISTER.md), [risks](../research/INTEGRATION_RISKS.md) and [validation plan](../testing/AI_INTEGRATION_VALIDATION_PLAN.md). All integrations remain unapproved and NOT TESTED. Blender Lab full-text review remains OPEN and production use HOLD; no direct or indirect Gemini routing permitted. Prefer native editor integration and local agents; do not expose unauthenticated endpoints. Account/plan eligibility and exact installed versions remain unverified.
+
+## Blender follow-up
+[Extended research](../research/BLENDER_LAB_MCP_RESEARCH.md) and [safety plan](../testing/BLENDER_MCP_SAFETY_PLAN.md) establish proposed qualification gates. Do not treat the upstream weak sandbox as a security boundary or expose the bridge remotely. No install or connection approved. Exact package versions and actual client compatibility remain OPEN.

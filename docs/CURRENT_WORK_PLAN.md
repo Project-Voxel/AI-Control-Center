@@ -18,3 +18,6 @@ Draft specifications, policies and governance documents are now available via th
 
 ## Technical discovery checkpoint — 2026-12-14
 Initial documentary research for step 3 is recorded in [AI feasibility report](research/AI_FEASIBILITY_REPORT.md). Phase 01 remains active; Phase 02 research has begun without approving implementation. Review [sources](research/SOURCE_REGISTER.md), [risks](research/INTEGRATION_RISKS.md) and [validation plan](testing/AI_INTEGRATION_VALIDATION_PLAN.md). Next: confirm team requirements and exact versions, obtain full Blender source evidence, validate account eligibility and provider routing on paper, and agree the storage architecture. No installations, connections or runtime tests authorized by this update.
+
+## Blender Lab follow-up — 2026-12-14
+[Extended Blender research](research/BLENDER_LAB_MCP_RESEARCH.md) records the Released designation, latest indexed release v1.0.3, compatibility evidence and upstream weak-sandbox limitations. Direct full source retrieval remains blocked. [Blender safety plan](testing/BLENDER_MCP_SAFETY_PLAN.md) defines proposed gates and 16 planned subcases. AI-T13 remains BLOCKED pending full source/provenance review; all runtime cases remain NOT TESTED. No installation or implementation approved.

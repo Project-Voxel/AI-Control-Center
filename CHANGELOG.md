@@ -2,6 +2,12 @@
 
 Records documentation changes; no software release exists. Dates and versions refer to the concept baseline unless otherwise specified.
 
+## Unreleased — Blender Lab MCP extended research (2026-12-14)
+- Added extended official-index evidence report and Blender-specific safety qualification plan.
+- Recorded Released designation, latest indexed v1.0.3, minimum Blender 5.1, version discrepancies and upstream weak-sandbox limitations.
+- Updated source register, risks, AI feasibility/specification, validation plan, README and work status.
+- Direct full upstream retrieval remains blocked; no executable packages downloaded, installed or run. All runtime tests NOT TESTED; production HOLD.
+
 ## Unreleased — AI feasibility research (2026-12-14)
 - Added source-based feasibility report, source register, risk register and planned validation cases.
 - Updated documentation index, project status, work plan and AI integration specification.

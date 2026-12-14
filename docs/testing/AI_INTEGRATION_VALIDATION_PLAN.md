@@ -28,3 +28,6 @@ G0: team scope/version/account approval and source review. G1: local isolated re
 
 ## Required evidence
 For each case: test ID, timestamp, baseline commit, versions, input classification, expected/actual outcome, result, sanitized artifact reference, reviewer and rollback record where applicable. Negative results are preserved. No fabricated evidence or actual tests during this research.
+
+## Blender-specific subplan
+[Blender MCP safety qualification plan](BLENDER_MCP_SAFETY_PLAN.md) expands AI-T13–15 into 16 planned subcases without renumbering the 18 parent cases. AI-T13 documentary review is partially supported but its full-source gate remains BLOCKED; all test cases remain NOT TESTED. Production and all execution HOLD pending explicit approval and security prerequisites.

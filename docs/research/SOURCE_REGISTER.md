@@ -1,4 +1,4 @@
-# Source Register — AI Feasibility v1.0
+# Source Register — AI Feasibility v1.1
 
 Access date: 2026-12-14. Official publisher material only. URLs are citations for documentary evidence, not proof of installation. FULL = page retrieved; INDEX = official search-index excerpt retrieved, full page not verified. Vendor pages may change; revalidate before approval.
 
@@ -8,7 +8,7 @@ Access date: 2026-12-14. Official publisher material only. URLs are citations fo
 | S02 | Epic, [UE 5.9 release notes](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes) | FULL | Experimental external ACP agents, toolsets, UI, Fab, Insights, Python |
 | S03 | Epic, [Python with AI agents](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-python-with-ai-agents-in-unreal-engine) | INDEX | Python editor scripting/toolsets |
 | S04 | Blender, [Lab MCP server](https://www.blender.org/lab/mcp-server/) | INDEX; direct retrieval failed | Add-on and explicit unrestricted code/data risk |
-| S05 | Blender, [Blender Lab](https://www.blender.org/lab/) | INDEX; direct retrieval failed | Lab roadmap/release timing not guaranteed |
+| S05 | Blender, [Blender Lab](https://www.blender.org/lab/) | INDEX; direct retrieval failed | Lab listing labels MCP Released; general Lab roadmap caveat |
 | S06 | Blender, [official Lab MCP repository](https://projects.blender.org/lab/blender_mcp) | INDEX; direct retrieval failed | Upstream project identity |
 | S07 | Blender, [Lab MCP server source directory](https://projects.blender.org/lab/blender_mcp/src/branch/main/mcp) | INDEX | Arbitrary Python execution; no safety claim |
 | S08 | Blender Foundation, [AI policies, May 1 2026](https://www.blender.org/news/upcoming-blender-development-fund-and-ai-policies/) | INDEX; direct retrieval failed | No generative core functionality planned in statement |
@@ -23,6 +23,25 @@ Access date: 2026-12-14. Official publisher material only. URLs are citations fo
 | S17 | Anthropic, [Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) | FULL | Python/TypeScript, tools, permissions and authentication restrictions |
 | S18 | MCP project, [2026-07-28 specification release](https://blog.modelcontextprotocol.io/posts/2026-07-28/) | FULL (release summary) | Protocol evolution, stateless core, authorization, deprecations |
 | S19 | OpenAI, [ChatGPT and API billing](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform) | INDEX | Separate billing |
+
+## Blender extended evidence — 2026-12-14
+All entries below are INDEX, even when detailed code was returned. Repeated direct retrieval failed for key pages; no live source checkout or package download was made.
+| ID | Official source | Evidence scope |
+|---|---|---|
+| S20 | [Upstream releases](https://projects.blender.org/lab/blender_mcp/releases) | Latest indexed v1.0.3, 2026-09-11; previous SDK fix; release assets |
+| S21 | [MCP bundle manifest on main](https://projects.blender.org/lab/blender_mcp/src/branch/main/mcp/manifest.json) | Package 1.0.2, schema 0.4, Python >=3.10, GPL |
+| S22 | [Python package metadata on main](https://projects.blender.org/lab/blender_mcp/src/branch/main/mcp/pyproject.toml?display=source) | Version 1.0.2, SDK constraint >=1.2.0,<2, dependencies |
+| S23 | [Blender add-on manifest on main](https://projects.blender.org/lab/blender_mcp/src/branch/main/addon/blender_mcp_addon/blender_manifest.toml) | Add-on 1.0.0, Blender >=5.1, network permission, GPL |
+| S24 | [Pinned upstream tool list](https://projects.blender.org/lab/blender_mcp/src/commit/dbbf836ad4b1025f14a2b3b504c43903f39e0b04/readme_tools.rst) | Tool inventory, interactive/background code, scene inspection, render and documentation |
+| S25 | [TCP server source on main](https://projects.blender.org/lab/blender_mcp/src/branch/main/addon/blender_mcp_addon/mcp_to_blender_server.py) | Localhost default, request processing and code execution; no authentication proof |
+| S26 | [Upstream commit graph](https://projects.blender.org/lab/blender_mcp/graph) | v1.0.3 tag metadata, subsequent license and manual changes |
+| S27 | [Local LLM guide](https://projects.blender.org/lab/blender_mcp/src/branch/main/readme_local_llm.rst) | HTTP transport option, online-access prerequisite, local workflow |
+| S28 | [Pinned earlier upstream README](https://projects.blender.org/lab/blender_mcp/src/commit/98dfe83db6e860ee4295ed1e3a9fa77b937acff1) | Explicit warning and VM recommendation |
+| S29 | [Weak sandbox source on main](https://projects.blender.org/lab/blender_mcp/src/branch/main/addon/blender_mcp_addon/weak_sandbox.py) | Explicit non-sandbox design and limited protections |
+| S30 | [Blender Lab Q1 2026 activity report](https://www.blender.org/development/blender-lab-activity-report-q1-2026/) | Artist-assistive MCP exploration |
+| S31 | [Upstream wiki](https://projects.blender.org/lab/blender_mcp/wiki) | Official documentation and proof-of-concept linkage |
+
+S04–S09 were revisited through official indexed content. The richer excerpts corroborate requirements, project structure, security warnings and AI policy, but direct full-text retrieval remains blocked. S20–S26 expose differing indexed release/manifest versions; do not assume same snapshot or package defect. Verify exact release artifacts before test authorization.
 
 ## Evidence limitations
 Full Blender Lab and Foundation pages were inaccessible through the research interface; indexed official excerpts support limited findings only. No source was independently archived, no exact installed component versions were observed, and no accounts, tools or runtime environments were connected. The MCP release summary is not a full conformance audit. Verify actual protocol versions supported by each client/server rather than assuming all implement the July 2026 revision. Recheck terms, commercial eligibility and source freshness at the next gate.
