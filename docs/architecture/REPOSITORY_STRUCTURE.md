@@ -56,8 +56,8 @@ The diagram is logical, not a hosting or network design. A local agent, shared s
 ## Validation gates
 Verify editor/API capability and version compatibility, permission scope, reproducibility, binary asset locking, recovery from conflicts and backup restore before enabling writes. Establish licenses, tests, and an approved deployment architecture before implementation.
 
-## Current documentation-only repository after Desktop MCP research
-This inventory is separate from the proposed module layout above. 33 Markdown files; no software modules or workflows. The original logical topology remains a proposal. Capitalized future Tests/ is distinct from current docs/testing/ planning documents; settle naming before implementation.
+## Current documentation-only repository after coordination architecture design
+This inventory is separate from the proposed module layout above. 39 Markdown files; no software modules or workflows. The original logical topology remains a proposal. Capitalized future Tests/ is distinct from current docs/testing/ planning documents; settle naming before implementation.
 
 ```text
 AI-Control-Center/
@@ -73,7 +73,12 @@ AI-Control-Center/
     ├── MASTER_PROMPT.md
     ├── PROJECT_STATUS.md
     ├── ROADMAP.md
-    ├── architecture/REPOSITORY_STRUCTURE.md
+    ├── architecture/
+    │   ├── ARCHITECTURE_DECISIONS.md
+    │   ├── CLIENT_COORDINATION_ARCHITECTURE.md
+    │   ├── DEPLOYMENT_SECURITY_ARCHITECTURE.md
+    │   ├── REPOSITORY_STRUCTURE.md
+    │   └── SYSTEM_ARCHITECTURE.md
     ├── concept/MASTER_CONCEPT.md
     ├── governance/
     │   ├── AUDIT_REMEDIATION_REGISTER.md
@@ -95,9 +100,11 @@ AI-Control-Center/
     │   ├── AI_INTEGRATION_SPEC.md
     │   ├── ASSET_PIPELINE.md
     │   ├── COLLABORATION_SPEC.md
+    │   ├── COORDINATION_CONTRACTS.md
     │   └── SYNCHRONIZATION_SPEC.md
     └── testing/
         ├── AI_INTEGRATION_VALIDATION_PLAN.md
+        ├── ARCHITECTURE_VALIDATION_PLAN.md
         ├── BLENDER_MCP_SAFETY_PLAN.md
         └── CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md
 ```
@@ -105,3 +112,6 @@ AI-Control-Center/
 Local-first candidate routes now include ChatGPT Desktop MCP as well as Codex/Claude Code; Web and Work Cloud have distinct connectivity/policies. Unreal MCP is Experimental, not an authenticated remote service. Blender remains isolated-test HOLD. See [AI feasibility](../research/AI_FEASIBILITY_REPORT.md) and [traceability](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md).
 
 Desktop MCP research adds a local-client candidate with no approved transport/configuration. See [Desktop research](../research/CHATGPT_DESKTOP_MCP_RESEARCH.md). Keep editor access per PC and independent from shared asset storage; local model inference is not assumed. No implementation or topology decision.
+
+## Coordination architecture refinement
+[System architecture](SYSTEM_ARCHITECTURE.md) defines 12 logical responsibilities, not deployed services. Earlier conceptual module layout remains nonbinding. Client adapters reuse existing tools; no duplicated AI engine. Future physical source folders, stack and packaging remain OPEN, no empty folders created. See [decisions](ARCHITECTURE_DECISIONS.md).

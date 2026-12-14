@@ -54,3 +54,6 @@ Update links when requirements, risks, cases or decisions change. Require a huma
 
 ## Desktop RT-T03 refinement
 [Desktop MCP validation subplan](../testing/CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md) adds D-T01–D-T18 as subcases, not new requirements. Applies to R-01,02,03,04,05,07,09,10,13,14,15 as relevant. Existing 15 requirement rows and 8 supplemental cases unchanged. All acceptance OPEN; runtime NOT TESTED; D-T13 documentary prerequisite BLOCKED. See [research](../research/CHATGPT_DESKTOP_MCP_RESEARCH.md).
+
+## Architecture qualification refinement
+[Architecture plan](../testing/ARCHITECTURE_VALIDATION_PLAN.md) adds A-T01–A-T16 proposed linked subcases across R-01–R-15; see [system architecture](../architecture/SYSTEM_ARCHITECTURE.md) and [contracts](../specifications/COORDINATION_CONTRACTS.md). Existing 15 requirement rows and 8 supplemental cases unchanged; no requirement accepted. All execution NOT TESTED, Blender prerequisite BLOCKED.

@@ -2,6 +2,11 @@
 
 Records documentation changes; no software release exists. Dates and versions refer to the concept baseline unless otherwise specified.
 
+## Unreleased — coordination architecture v1.0-draft (2026-12-14)
+- Added six architecture, contract, decision and qualification documents for existing AI client reuse.
+- Defined 12 logical components, manual-first handoff and conditional SDK adapters, trust zones, task lifecycle and 16 planned architecture subcases.
+- Extended sources S43–S46; preserved 15 requirements and existing risk/test IDs. No stack, hosting, storage, provider or implementation approved.
+
 ## Unreleased — ChatGPT Desktop MCP research (2026-12-14)
 - Added detailed Desktop/Classic/Codex/Work transport and execution-surface research and 18 RT-T03 subcases.
 - Documented Unreal tool-search dispatcher risk, conflicting vendor default-activation statements, Blender STDIO bridge, isolation and privacy limits.

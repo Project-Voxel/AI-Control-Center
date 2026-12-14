@@ -18,3 +18,6 @@ Use reviewed branches or equivalent change proposals, source-control locks for n
 
 ## Proposed acceptance cases
 Two independent identities; denied cross-project access; concurrent task assignment; binary edit collision; rejected review; audit reconstruction; revoked user access; offline reconnection without lost changes. Hosting and identity provider remain open.
+
+## Proposed lifecycle refinement
+[Coordination contracts](COORDINATION_CONTRACTS.md) add READY, CANCEL_REQUESTED, UNCERTAIN and CANCELED to the proposed existing lifecycle, without changing requirement acceptance. Task approval and actual client enforcement are separate; lost executor does not imply rollback. Manual-first handoff, individual accounts and private shared context; no cross-PC credential or conversation sync. Design pending approval.

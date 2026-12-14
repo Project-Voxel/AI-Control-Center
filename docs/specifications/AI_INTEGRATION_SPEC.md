@@ -39,3 +39,6 @@ Treat Unreal MCP as Experimental overall. ChatGPT Desktop may use local MCP; Web
 
 ## Desktop detailed research boundary
 See [Desktop research](../research/CHATGPT_DESKTOP_MCP_RESEARCH.md) and [RT-T03 subplan](../testing/CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md). Local transport does not establish compatibility, offline inference or security. Verify actual Desktop/Classic, mode, executor, account and exact versions. Unreal HTTP and Blender STDIO are candidate transports; never expose raw editor endpoints or enable generic dispatch/arbitrary Python in read-only scope without an independently proven operation-level boundary. Conflicting Unreal auto-start documentation requires actual version inspection. Blender source BLOCKED; execution HOLD. No connection or config created.
+
+## Coordination design refinement
+[Existing client architecture](../architecture/CLIENT_COORDINATION_ARCHITECTURE.md) defines manual handoff L0, conditional SDK L1, optional app-server L2 and gap-driven mediation L3. No arbitrary existing chat control or consumer token reuse. [Contracts](COORDINATION_CONTRACTS.md) and [trust boundaries](../architecture/DEPLOYMENT_SECURITY_ARCHITECTURE.md) are proposals; actual execution enforcement and approvals required. All integration states unchanged.

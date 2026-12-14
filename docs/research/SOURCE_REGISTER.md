@@ -68,3 +68,13 @@ S03, S11, S14 and S19 upgraded to FULL after direct retrieval. The original 13 n
 | S42 | [Importing and syncing plugin marketplaces from GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github) | FULL | Desktop-only label and separate role/auth conditions |
 
 S01,S10,S32,S33 re-opened; S04 direct retry blocked, S40 indexed only. 42 registered entries, not 42 independently archived sources. See [Desktop report](CHATGPT_DESKTOP_MCP_RESEARCH.md) and [dated evidence](SOURCE_EVIDENCE_SNAPSHOTS.md). No runtime or package proof.
+
+## Coordination architecture source review — 2026-12-14
+| ID | Official source | Access | Evidence scope |
+|---|---|---|---|
+| S43 | [Codex App Server](https://learn.chatgpt.com/docs/app-server) | FULL | Rich client/session/events and approvals protocol; distinct from MCP; prefer SDK for automated jobs |
+| S44 | [Run Claude Code programmatically](https://code.claude.com/docs/en/headless) | FULL | CLI/Agent SDK noninteractive interfaces and structured output; permission review required |
+| S45 | [Developer settings](https://learn.chatgpt.com/docs/developer-settings?surface=app) | FULL | Same-project Desktop/IDE context; shared Codex config; managed Work distinction |
+| S46 | [Codex MCP server removal](https://learn.chatgpt.com/docs/mcp-server) | INDEX | Removed server, app-server not an MCP drop-in |
+
+S13 and S17 re-opened; S01 official indexed content reconfirmed experimental/local unauthenticated editor boundary. S43–S46 extend source register to 46 entries. These are source links and paraphrased research notes, not immutable archives or runtime proof. No new Blender full-source review. See [client coordination](../architecture/CLIENT_COORDINATION_ARCHITECTURE.md).

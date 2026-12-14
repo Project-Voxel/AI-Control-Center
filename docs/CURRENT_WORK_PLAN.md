@@ -27,3 +27,6 @@ Initial documentary research for step 3 is recorded in [AI feasibility report](r
 
 ## Desktop MCP research checkpoint — 2026-12-14
 [Research](research/CHATGPT_DESKTOP_MCP_RESEARCH.md) and [validation subplan](testing/CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md) document local STDIO/Streamable HTTP, surface/account boundaries, Unreal experimental server and generic dispatcher risk, Blender bridge HOLD. Next: approve exact versions/modes and test scope, resolve storage decisions and verify operation-level restrictions before any connection. 18 new RT-T03 subcases NOT TESTED; no implementation or settings changes authorized.
+
+## Coordination architecture checkpoint — 2026-12-14
+[System design](architecture/SYSTEM_ARCHITECTURE.md), [decision register](architecture/ARCHITECTURE_DECISIONS.md) and [qualification plan](testing/ARCHITECTURE_VALIDATION_PLAN.md) are ready for review, not implementation. Next: storage/locking/backup research, team roles and private data boundary, exact client and engine versions, proposed ADR approval and scoped test authorization. No automatic client control, services or code implemented. No phase advancement.

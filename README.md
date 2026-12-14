@@ -56,6 +56,15 @@ AI Control Center is intended to help a team of human developers coordinate AI t
 - [Repository protection review](docs/governance/REPOSITORY_PROTECTION_REVIEW.md)
 - [Dated source evidence notes](docs/research/SOURCE_EVIDENCE_SNAPSHOTS.md)
 
+## Technical architecture — proposed
+
+- [System architecture](docs/architecture/SYSTEM_ARCHITECTURE.md)
+- [Existing client coordination](docs/architecture/CLIENT_COORDINATION_ARCHITECTURE.md)
+- [Coordination contracts](docs/specifications/COORDINATION_CONTRACTS.md)
+- [Deployment and trust boundaries](docs/architecture/DEPLOYMENT_SECURITY_ARCHITECTURE.md)
+- [Architecture decisions](docs/architecture/ARCHITECTURE_DECISIONS.md)
+- [Architecture qualification plan](docs/testing/ARCHITECTURE_VALIDATION_PLAN.md)
+
 ## Public repository boundary
 
 This repository is public. Do not commit credentials, private conversations, personal data, proprietary game assets, private machine paths or confidential project information. The actual game and its data may use a separate restricted workspace, subject to team approval.
