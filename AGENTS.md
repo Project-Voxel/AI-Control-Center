@@ -1,6 +1,6 @@
 # AI Agent Instructions
 
-Read README.md, docs/concept/MASTER_CONCEPT.md, docs/PROJECT_STATUS.md, docs/CURRENT_WORK_PLAN.md and docs/architecture/REPOSITORY_STRUCTURE.md before project work.
+Read README.md, docs/concept/MASTER_CONCEPT.md, docs/PROJECT_STATUS.md, docs/CURRENT_WORK_PLAN.md and docs/architecture/REPOSITORY_STRUCTURE.md before project work. Also read docs/MASTER_PROMPT.md, docs/requirements/PROJECT_REQUIREMENTS.md and docs/requirements/PROJECT_SCOPE.md; consult applicable specifications and policies.
 
 - Current phase is concept only. Do not implement software, create workflows, enable external AI connections, or change game assets without authorization.
 - Target Unreal Engine 5+ and team collaboration. Never introduce Google Gemini as a planned provider.

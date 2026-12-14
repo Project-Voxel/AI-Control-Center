@@ -28,6 +28,16 @@ AI Control Center is intended to help a team of human developers coordinate AI t
 - [Current work plan](docs/CURRENT_WORK_PLAN.md)
 - [Agent instructions](AGENTS.md)
 
+## Documentation foundation
+
+- [Master project instructions](docs/MASTER_PROMPT.md)
+- [Project requirements](docs/requirements/PROJECT_REQUIREMENTS.md) · [Scope](docs/requirements/PROJECT_SCOPE.md)
+- [AI integration](docs/specifications/AI_INTEGRATION_SPEC.md) · [Collaboration](docs/specifications/COLLABORATION_SPEC.md)
+- [Storage policy](docs/policies/STORAGE_POLICY.md) · [Synchronization](docs/specifications/SYNCHRONIZATION_SPEC.md) · [Asset pipeline](docs/specifications/ASSET_PIPELINE.md)
+- [Roadmap](docs/ROADMAP.md) · [Security](SECURITY.md)
+- [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md)
+- [Changelog](CHANGELOG.md) · [License decision (open)](docs/governance/LICENSE_DECISION.md)
+
 ## Public repository boundary
 
 This repository is public. Do not commit credentials, private conversations, personal data, proprietary game assets, private machine paths or confidential project information. The actual game and its data may use a separate restricted workspace, subject to team approval.

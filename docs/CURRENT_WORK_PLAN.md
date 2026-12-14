@@ -12,3 +12,6 @@ Phase 01 — Concept and requirements. No implementation authorized.
 8. Obtain approval before creating application code, plugins, CI or external connections.
 
 Exit criteria: agreed requirements and architecture, recorded decisions, approved implementation scope. No builds or tests have been executed.
+
+## Documentation foundation
+Draft specifications, policies and governance documents are now available via the [README](../README.md). Review them as part of step 1; do not treat their presence as team approval or technical validation. The license decision remains open. Record decisions and acceptance evidence before progressing to implementation.

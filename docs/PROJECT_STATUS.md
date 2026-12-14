@@ -13,6 +13,8 @@ Concept baseline: v0.2.3 | 2026-12-14
 | Repository structure | DESIGNED |
 | AI provider selection | OPEN |
 | Storage and synchronization | OPEN |
+| Documentation foundation | DESIGNED — draft specifications and policies added |
+| License decision | OPEN |
 | Software implementation | NOT STARTED |
 | Technical integration tests | NOT TESTED |
 
