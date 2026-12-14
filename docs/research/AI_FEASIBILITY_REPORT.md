@@ -1,4 +1,4 @@
-# AI Integration Feasibility Report v1.2
+# AI Integration Feasibility Report v1.3
 
 **Date:** 2026-12-14 | **Baseline:** concept v0.2.3 | **Status:** documentary research, partial source access; all runtime tests NOT TESTED.
 **Starting checkpoint:** b02a27480f0118d0b3eef6ac6b24510e09f0744e09382e43d91832d08a9007c4
@@ -48,3 +48,6 @@ See [extended Blender report](BLENDER_LAB_MCP_RESEARCH.md) and [safety qualifica
 
 ## Audit update — v1.2
 ChatGPT Desktop is an additional local candidate, not a proof of integration. Current official MCP guide S32 distinguishes Desktop, CLI/IDE, Web and Work Cloud. Desktop configuration is shared with Codex; local plugins are documented separately (S33); public desktop-only plugin submissions have eligibility constraints (S34). Do not build a public plugin or remote bridge merely to reach local editors. Prefer evaluated existing local tools; confirm each account, operating system, desktop version, executor, approval scope and MCP transport. Never connect Blender until B-G0 and safety gates are satisfied. Unreal MCP is explicitly Experimental as a whole; availability in UE 5.9 is not a production assurance. See [dated evidence](SOURCE_EVIDENCE_SNAPSHOTS.md), [traceability/RT-T03](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md) and [audit register](../governance/AUDIT_REMEDIATION_REGISTER.md). No software, connections or tests executed.
+
+## Desktop integration update — v1.3
+[Desktop research](CHATGPT_DESKTOP_MCP_RESEARCH.md) distinguishes new app/Classic and actual local/cloud executor; Unreal HTTP and Blender STDIO are transport matches on paper, not tested interoperability. Unreal default activation guidance conflicts (S01,S41); verify actual state. Default tool search includes general dispatch, so tool-name filtering alone is insufficient for operation-level security. See [Desktop subplan](../testing/CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md), 18 RT-T03 subcases. Blender S04/S40 direct access failed again; AI-T13/B-T01 BLOCKED and execution HOLD. All runtime tests NOT TESTED.

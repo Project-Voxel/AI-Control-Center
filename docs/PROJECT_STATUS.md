@@ -20,7 +20,7 @@ Concept baseline: v0.2.3 | 2026-12-14
 | Phase 01 | ACTIVE — concept and requirements |
 | Phase 02 | RESEARCH IN PROGRESS — formal entry not approved |
 | Unreal MCP | DOCUMENTED / EXPERIMENTAL — runtime NOT TESTED |
-| ChatGPT Desktop local MCP | DOCUMENTED — actual account and client NOT TESTED |
+| ChatGPT Desktop local MCP | DOCUMENTED — transport fit on paper; actual mode/account/client and editor compatibility NOT TESTED |
 | Blender full-source prerequisite | BLOCKED — AI-T13 / B-T01 |
 | Audit remediation | 10 addressed; 7 DOC RESOLVED, 1 BLOCKED, 1 research complete/action OPEN, 1 PARTIAL |
 | Repository protection | OPEN — reviewed; no settings changed |
@@ -33,3 +33,5 @@ Concept baseline: v0.2.3 | 2026-12-14
 Documentation only. No operational claims. Public repository; confidential project data must remain outside it. Read the master concept and architecture for current scope.
 
 See [audit register](governance/AUDIT_REMEDIATION_REGISTER.md) and [requirements traceability](requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md). All 18 parent AI cases, 16 Blender subcases and 8 supplemental cases are unexecuted. AI-T13/B-T01 documentary prerequisite BLOCKED, Blender execution/production HOLD.
+
+Desktop research [report](research/CHATGPT_DESKTOP_MCP_RESEARCH.md) and [subplan](testing/CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md) add 18 RT-T03 subcases; none executed. Existing 18 AI parent, 16 Blender subcases and 8 supplemental cases preserved. Unreal dispatcher/activation settings and effective isolation OPEN; Blender source BLOCKED, execution HOLD.

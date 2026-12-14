@@ -34,3 +34,6 @@ For each case: test ID, timestamp, baseline commit, versions, input classificati
 
 ## Supplemental traceability cases
 The [requirements traceability matrix](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md) defines RT-T01–RT-T08 (proposed, NOT TESTED) including Desktop local MCP RT-T03, storage/restore and protection RT-T06. These complement the 18 existing cases without renumbering. No tests, security changes or software implementation authorized. See [audit register](../governance/AUDIT_REMEDIATION_REGISTER.md).
+
+## Desktop-specific refinement
+[Desktop MCP validation subplan](CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md) expands RT-T03 into 18 planned subcases and links existing AI/Blender cases. No parent IDs renumbered, no runtime tests run. D-T13 full-source prerequisite remains BLOCKED; Blender execution HOLD. No authorization to configure or install.

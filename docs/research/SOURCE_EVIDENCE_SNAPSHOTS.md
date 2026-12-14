@@ -36,3 +36,17 @@ These are dated, version-aware **paraphrased research notes**, not full webpage 
 
 ## Reproducibility gap
 31 previous source entries retained; six additional references S32–S37 recorded. Four formerly INDEX non-Blender entries upgraded following direct retrieval (S03,S11,S14,S19). All 13 original non-Blender pages were opened in this remediation, with S18 specifically a release summary. The earlier audit attempted all 18 Blender links; this remediation re-attempted four key Blender URLs (S04,S20,S21,S29) without direct success. Other Blender evidence is historical and labeled accordingly. No original page contents or release packages archived. Full-source review and exact release verification remain BLOCKED. Source freshness must be revisited at selection and qualification. AUD-010 documentation updated; immutable source archival remains OPEN.
+
+## Desktop follow-up evidence notes — 2026-12-14
+| Source | Access | Locator / paraphrased finding |
+|---|---|---|
+| S01 | FULL, re-opened | Tool Search, How the Server Runs, Configuration Reference, Limitations: default meta-tool dispatcher, local HTTP/SSE, no auth, instance metadata, serial calls |
+| S32 | FULL, re-opened | Connect existing MCP, Desktop configuration, Web, other options: shared host configuration, local executor, scoped tools, Work Cloud limitations |
+| S33,S10 | FULL, re-opened | Local plugins vs remote custom MCP route; authorization and surface restrictions |
+| S38 | FULL | Configuration reference MCP fields: executor, allow/deny, per-tool approval, timeout, auth fallback |
+| S39 | FULL | Moving to new app: new Desktop vs Classic, Windows/macOS, distinct modes |
+| S40,S04 | INDEX; direct retries failed | README STDIO/TCP architecture and Lab isolation warning; not full review |
+| S41 | FULL | PCG prerequisites: plugin/server default statements differ from S01; actual version/settings inspection needed |
+| S42 | FULL | Desktop-only marketplace label and underlying authorization requirements |
+
+These are paraphrased notes, not immutable source archives. No exact installation, account, version or release verified. No software or package downloaded or executed.

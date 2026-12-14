@@ -43,6 +43,8 @@ AI Control Center is intended to help a team of human developers coordinate AI t
 - [AI feasibility report](docs/research/AI_FEASIBILITY_REPORT.md)
 - [Blender Lab MCP extended research](docs/research/BLENDER_LAB_MCP_RESEARCH.md)
 - [Blender MCP safety qualification plan](docs/testing/BLENDER_MCP_SAFETY_PLAN.md)
+- [ChatGPT Desktop MCP research](docs/research/CHATGPT_DESKTOP_MCP_RESEARCH.md)
+- [Desktop MCP validation subplan](docs/testing/CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md)
 - [Official source register](docs/research/SOURCE_REGISTER.md)
 - [Integration risks](docs/research/INTEGRATION_RISKS.md)
 - [Planned validation cases](docs/testing/AI_INTEGRATION_VALIDATION_PLAN.md)

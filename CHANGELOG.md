@@ -2,6 +2,12 @@
 
 Records documentation changes; no software release exists. Dates and versions refer to the concept baseline unless otherwise specified.
 
+## Unreleased — ChatGPT Desktop MCP research (2026-12-14)
+- Added detailed Desktop/Classic/Codex/Work transport and execution-surface research and 18 RT-T03 subcases.
+- Documented Unreal tool-search dispatcher risk, conflicting vendor default-activation statements, Blender STDIO bridge, isolation and privacy limits.
+- Extended sources S38–S42, risk register, traceability, architecture inventory and project status.
+- No implementation, connection, settings change or runtime tests; Blender source prerequisite BLOCKED and execution HOLD.
+
 ## Unreleased — audit remediation (2026-12-14)
 - Addressed AUD-001–AUD-010: seven documentation resolutions; Blender full-source review BLOCKED; repository protection action OPEN; source archival PARTIAL.
 - Added requirements traceability, protection review, dated source evidence and audit register.

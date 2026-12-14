@@ -1,4 +1,4 @@
-# AI Integration Risk Register v1.2
+# AI Integration Risk Register v1.3
 
 Date: 2026-12-14. All controls proposed, none implemented. Severity is a preliminary design estimate. See [source register](SOURCE_REGISTER.md).
 
@@ -30,3 +30,15 @@ See [extended report](BLENDER_LAB_MCP_RESEARCH.md) and [safety gates](../testing
 
 ## Audit risk governance
 Owner roles are proposed, not assigned. No mitigation has been implemented or verified; residual estimates therefore conservatively retain original severity and are not accepted. Target residual levels and acceptance criteria require team decision and actual control evidence. Review per selected version/client, assign named accountable owners privately and record review date, status, evidence, residual impact/likelihood and acceptance decision. Desktop local MCP adds another possible client surface under AI-R01,R03,R07,R09,R10,R16; no security reduction is assumed. The repository protection gap AUD-005 is tracked separately in [protection review](../governance/REPOSITORY_PROTECTION_REVIEW.md) and [audit register](../governance/AUDIT_REMEDIATION_REGISTER.md); no extra AI risk IDs were introduced. See [requirement/test mapping](../requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md).
+
+## Desktop-specific risk refinements
+No new AI risk IDs; existing risks remain OPEN, residual severity unchanged and proposed roles unassigned.
+| Existing risk | New evidence / proposed qualification |
+|---|---|
+| AI-R01,R03,R10 | Unreal meta-tool dispatcher can select underlying actions by arguments; client allowlist is not a sufficient security boundary. Require effective operation-level restriction, independent boundary proof and D-T07. |
+| AI-R06 | S01/S41 conflict about default startup; inspect actual version/settings rather than assume inactive server (D-T05). |
+| AI-R07,R09,R17 | Local transport is not offline model execution; validate executor, approved egress, classified context and screenshot/path minimization (D-T02,T04,T12,T18). |
+| AI-R02,R13,R15,R16 | Blender STDIO launcher and TCP add-on remain separate trust boundaries; full source BLOCKED, no execution (D-T13–15). |
+| AI-R05,R11 | Shared config same host only; instance identity, serialized writes, stale catalog/timeouts and two-PC isolation (D-T03,T10,T11,T17). |
+
+See [Desktop research](CHATGPT_DESKTOP_MCP_RESEARCH.md) and [Desktop validation subplan](../testing/CHATGPT_DESKTOP_MCP_VALIDATION_PLAN.md). All mitigation proposals unimplemented.

@@ -1,4 +1,4 @@
-# Source Register — AI Feasibility v1.2
+# Source Register — AI Feasibility v1.3
 
 Access date: 2026-12-14. Official publisher material only. URLs are citations for documentary evidence, not proof of installation. FULL = page retrieved; INDEX = official search-index excerpt retrieved, full page not verified. Vendor pages may change; revalidate before approval.
 
@@ -57,3 +57,14 @@ Full Blender Lab and Foundation pages were inaccessible through the research int
 | S37 | [GitHub about rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) | INDEX | Ruleset scope, layering and eligibility |
 
 S03, S11, S14 and S19 upgraded to FULL after direct retrieval. The original 13 non-Blender pages were re-opened in this remediation; S18 is the release summary, not the whole specification. S04, S20, S21, S29 direct retries remain blocked. Other Blender entries retain historical INDEX evidence. See [dated source evidence notes](SOURCE_EVIDENCE_SNAPSHOTS.md) for scope and immutable archive gap. These notes are not original-page archives or source hashes. 37 registered source entries; no runtime qualification.
+
+## Desktop MCP research additions — 2026-12-14
+| ID | Official source | Access | Evidence scope |
+|---|---|---|---|
+| S38 | [ChatGPT Learn configuration reference](https://learn.chatgpt.com/docs/config-file/config-reference) | FULL | Executor identity, tool allow/deny and approval modes, startup/timeout, credentials |
+| S39 | [Moving to the new ChatGPT desktop app](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app) | FULL | Windows/macOS new app, Classic distinction, modes and history |
+| S40 | [Blender Lab upstream README](https://projects.blender.org/lab/blender_mcp/src/branch/main/readme.md?display=source) | INDEX; direct retrieval failed | STDIO process and local TCP add-on bridge |
+| S41 | [Epic PCG and LLMs using Unreal MCP](https://dev.epicgames.com/documentation/unreal-engine/working-with-pcg-and-llms-using-unreal-mcp-in-unreal-engine?lang=en-US) | FULL | Experimental PCG workflow; default activation differs from S01 |
+| S42 | [Importing and syncing plugin marketplaces from GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github) | FULL | Desktop-only label and separate role/auth conditions |
+
+S01,S10,S32,S33 re-opened; S04 direct retry blocked, S40 indexed only. 42 registered entries, not 42 independently archived sources. See [Desktop report](CHATGPT_DESKTOP_MCP_RESEARCH.md) and [dated evidence](SOURCE_EVIDENCE_SNAPSHOTS.md). No runtime or package proof.
