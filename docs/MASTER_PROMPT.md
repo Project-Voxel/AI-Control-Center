@@ -30,3 +30,6 @@ Read baseline, verify target and state, plan within scope, stop on conflict or a
 
 ## Evidence
 Documentary status separate from test/acceptance status. Commit or AI message is not proof of game/MCP behavior. Preserve negative results and checkpoints. Tests NOT TESTED; Blender full-source prerequisite BLOCKED, execution HOLD. Review [traceability](requirements/REQUIREMENTS_TRACEABILITY_MATRIX.md) and [audit register](governance/AUDIT_REMEDIATION_REGISTER.md).
+
+## Specialist skills
+Choose the relevant [skill](../skills/README.md) and its full SKILL.md for each human-owned task. Provide approved context and task packet; use explicit selection where supported or [manual reference](../skills/USAGE.md). Skills are instructions, not independent agents or authorization. Follow existing guardrails and distinguish documentation checks from client behavior. No ACC software or Gemini.

@@ -81,3 +81,15 @@ S13 and S17 re-opened; S01 official indexed content reconfirmed experimental/loc
 
 ## Repository-only scope (v0.3.0)
 All S01–S46 entries, access classifications and prior research dates retained unchanged. SDK, app-server and API sources are historical/vendor reference evidence, not ACC implementation choices. No external sources re-fetched or access statuses upgraded in this documentation-only correction.
+
+## Agent Skills research — 2026-12-14
+| ID | Official source | Access | Evidence scope |
+|---|---|---|---|
+| S47 | [Agent Skills specification](https://agentskills.io/specification) | FULL | Required YAML, folder and name constraints, optional fields |
+| S48 | [OpenAI Build skills](https://learn.chatgpt.com/docs/build-skills) | FULL | Codex and Desktop use, .agents/skills, explicit invocation, CLI description changes |
+| S49 | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | FULL | Eligible workspace plans, upload, permissions, scanning |
+| S50 | [Claude Code skills](https://code.claude.com/docs/en/skills) | FULL | .claude/skills discovery, invocation, scope, sync and collisions |
+| S51 | [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | FULL | Custom upload, code execution prerequisite and eligibility |
+| S52 | [Create custom skills in Claude](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) | INDEX | ZIP folder packaging and testing guidance |
+
+52 source entries. S47–S51 full pages retrieved; S52 retrieved through official indexed content, not independently opened in full. No archive or runtime proof. Existing S01–S46 evidence preserved. See [compatibility research](AGENT_SKILLS_COMPATIBILITY.md).

@@ -2,6 +2,11 @@
 
 Records documentation changes; no software release exists. Dates and versions refer to the concept baseline unless otherwise specified.
 
+## Skills library v1.0.0 (2026-12-14)
+- Added 16 canonical instruction-only SKILL.md files, skills index, client usage, official compatibility research and 22 planned validation cases.
+- Linked skills into master instructions, status, work plan, task templates, source register and repository inventory.
+- No scripts, plugin manifests, installations, settings changes, software implementation or client behavior tests. Gemini excluded; concept remains v0.3.0.
+
 ## Concept v0.3.0 — repository-only scope correction (2026-12-14)
 - User confirmed ACC is a GitHub coordination repository, not a standalone program.
 - Superseded application architecture, software roadmap, dashboard, SDK adapters, hosting, database and installation/updates design.

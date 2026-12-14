@@ -28,6 +28,15 @@ AI Control Center (ACC) is a central GitHub repository for human coordination of
 - [Current work plan](docs/CURRENT_WORK_PLAN.md)
 - [Agent instructions](AGENTS.md)
 
+## Agent Skills library — v1.0.0
+
+- [16 specialist skills](skills/README.md)
+- [ChatGPT, Codex and Claude usage](skills/USAGE.md)
+- [Official standards and compatibility](docs/research/AGENT_SKILLS_COMPATIBILITY.md)
+- [Skill validation plan](docs/testing/SKILLS_VALIDATION_PLAN.md)
+
+Instruction-only canonical Markdown. Native installation and behavioral qualification remain NOT TESTED; no Gemini or ACC software.
+
 ## Documentation foundation
 
 - [Master project instructions](docs/MASTER_PROMPT.md)

@@ -46,3 +46,6 @@ Never publish private prompts, credentials, local paths or proprietary game deta
 OPEN -> ASSIGNED -> READY (approval checked) -> IN_PROGRESS -> REVIEW -> VERIFIED -> CLOSED. BLOCKED/REJECTED/UNCERTAIN/CANCEL_REQUESTED/CANCELED as needed. Canceled does not imply rollback. Human reconciles uncertain effects before retry. Preserve prior record revisions and review comments; no automated state machine/event service. One owner per asset; if actual lock enforcement unavailable, coordinate exclusive human ownership and reviewed publish. Human convention is not a technical lock.
 
 See [collaboration](COLLABORATION_SPEC.md), [master prompt](../MASTER_PROMPT.md), [client handoff](../architecture/CLIENT_COORDINATION_ARCHITECTURE.md) and [sync](SYNCHRONIZATION_SPEC.md).
+
+## Skill-based handoff
+Use the [central skills index](../../skills/README.md) for specialist procedures beyond the short prompts above. Record skill name/version and approved Git revision in the task packet and result. The [usage guide](../../skills/USAGE.md) explains manual and native client-specific routes. No automatic execution, delegation or extra privileges.

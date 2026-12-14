@@ -17,3 +17,6 @@ Phase 01 remains active; Phase 02 research in progress, formal entry OPEN. User 
 8. Only after team acceptance, use approved procedures for actual game development in the separately authorized workspace.
 
 No ACC development or deployment phase. No test run or integration configured. Historical work remains in Git history and [changelog](../CHANGELOG.md); research and test IDs retained.
+
+## Skills library checkpoint
+The [16 specialist skills](../skills/README.md) and [client usage guide](../skills/USAGE.md) are ready for document review. Review selection boundaries and confirm actual account/client eligibility before any separately approved import or native discovery/behavior trial. [22 skill validation cases](testing/SKILLS_VALIDATION_PLAN.md) NOT TESTED. No phase advancement or new software.

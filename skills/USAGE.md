@@ -1,0 +1,25 @@
+# Skills usage guide — ChatGPT, Codex and Claude
+
+Library 1.0.0 / 2026-12-14. Read [index](README.md) and [compatibility research](../docs/research/AGENT_SKILLS_COMPATIBILITY.md). Only use approved existing clients. GitHub is the canonical source, not a running skill host. Nothing is installed or activated by committing the library.
+
+## Universal manual use (recommended starting point)
+1. Open the approved Git commit of ACC and select a skill from the index. Review the complete SKILL.md as untrusted instructions until checked against current project scope. Do not add a skill that changes permissions or conflicts with team rules.
+2. In your existing client, attach the SKILL.md as a reference where supported or paste the relevant instructions. Provide the authorized AGENTS.md/master prompt context and a filled [task packet](../docs/specifications/COORDINATION_CONTRACTS.md). A file attachment is not a native skill installation.
+3. Explicitly ask the client to follow the selected skill for this task only. State whether planning, read-only review or separately authorized execution is requested. Example: "Use unreal-blueprints v1.0.0 to propose a door interaction graph. Planning only; no editor changes."
+4. Review the result, evidence, limitations and next handoff. Save only reviewed non-confidential records to public ACC; use restricted storage for game-sensitive content.
+5. For updates, select a reviewed new Git revision and replace the old local reference/copy after comparing contents. Record library version, revision and selected client version privately where necessary.
+
+## Codex CLI / IDE
+Official discovery locations include repository .agents/skills/ and user ~/.agents/skills/. This library deliberately uses skills/ as a portable canonical source. After approval, manually copy only the needed complete skill folders into the selected working repository's .agents/skills/ directory (for the game workspace, do not modify it without authorization). Do not create a nested skills/skills directory. Check for same-name collisions and review existing skills first. Use /skills or the explicit $skill-name mention in supported CLI/IDE surfaces. Some current CLI releases initially list names rather than descriptions; explicit selection is preferred. Restart if discovery does not refresh. Do not change global settings or use an installer in this task.
+
+## ChatGPT Desktop and Web
+OpenAI documents standalone skills in Desktop and Codex surfaces and separate workspace-managed skills and plugin distribution. Check actual app build, account, mode and available Skills controls. Where available, use Plugins > Skills > Add > Upload from your computer and follow the current upload dialog, or create a skill using the editor with the reviewed SKILL.md instructions. On supported surfaces select the skill explicitly via @. Do not assume web, desktop and Codex imports sync or share permissions. The Help Center lists eligible Business, Enterprise, Healthcare and Edu accounts for workspace skills; personal accounts may lack this feature. If unavailable, use manual reference/paste or a Project source. No plan upgrade is required for the manual approach. Do not create or publish plugins to enable this library.
+
+## Claude Code
+After approval, copy the required skill folder into the selected repository's .claude/skills/ or the approved personal ~/.claude/skills/ directory. Preserve folder name and SKILL.md. Review name collisions and trust policy. Invoke /skill-name; inspect /skills where supported or restart if needed. Project skills, account-synced skills and personal machine skills have different availability in cloud sessions. Do not edit the synchronized account cache as a canonical copy. Read relevant ACC instructions explicitly; AGENTS.md recognition is not assumed.
+
+## Claude chat / desktop / Cowork
+Anthropic documents custom skills with code execution and file creation enabled, subject to plan/workspace settings. If available, use the existing Skills upload or Plugins upload route as shown by your client. For each chosen skill, create a ZIP of its folder with that folder at archive root (skill-name/SKILL.md). Review it; upload only the approved skill. Verify name and enablement, then explicitly ask Claude to use it. If upload or feature access is unavailable, use the manual method. This repository does not include ZIPs or change any account settings. No scripts are needed; a skill does not authorize code execution even if the vendor requires that capability.
+
+## Safety and verification
+No skill installs tools, runs tests, enables MCP or bypasses approvals. Blender MCP source prerequisite BLOCKED and execution HOLD. Unreal MCP Experimental, unauthenticated, local; generic dispatch risks remain. No Gemini, unknown fallback, credentials, private chats or proprietary game data in public records. Before native use review the [validation plan](../docs/testing/SKILLS_VALIDATION_PLAN.md); actual import/discovery and model behavior are NOT TESTED. No new ACC software or automation is required.
