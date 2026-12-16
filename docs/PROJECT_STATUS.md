@@ -31,3 +31,8 @@ Existing research retained: 52 registered sources, 17 AI risks; 18 AI parent cas
 Application-oriented design at a0c53af56af7b2a943f6cc6c8130fac89b367bc86692089ed1deab948881be26 superseded; no source code existed and no implementation planned. Git history retains earlier documents.
 
 Skills index: [16 skills](../skills/README.md); [usage](../skills/USAGE.md), [compatibility research](research/AGENT_SKILLS_COMPATIBILITY.md) and [22 planned skill cases](testing/SKILLS_VALIDATION_PLAN.md). No account configuration or installation; existing integration qualification unchanged.
+
+
+## Coordination update · 2026-12-16
+
+The [working guide](../README.md), [task templates](../prompts/README.md), [maintenance procedure](../ONDERHOUD.md) and [handoff template](../handoffs/README.md) are available. At the next handoff verify the starting revision and evidence links. Runtime integration and automated scheduling remain outside this documentation update.

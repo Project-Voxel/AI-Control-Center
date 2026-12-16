@@ -2,6 +2,9 @@
 
 Records documentation changes; no software release exists. Dates and versions refer to the concept baseline unless otherwise specified.
 
+## Project-Voxel working guide (2026-12-16)
+- Added task routing, maintenance, tool boundaries, storage guidance and recovery after interruption. The skill library and research remain unchanged.
+
 ## Skills library v1.0.0 (2026-12-14)
 - Added 16 canonical instruction-only SKILL.md files, skills index, client usage, official compatibility research and 22 planned validation cases.
 - Linked skills into master instructions, status, work plan, task templates, source register and repository inventory.

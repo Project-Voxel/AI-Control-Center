@@ -20,3 +20,8 @@ No ACC development or deployment phase. No test run or integration configured. H
 
 ## Skills library checkpoint
 The [16 specialist skills](../skills/README.md) and [client usage guide](../skills/USAGE.md) are ready for document review. Review selection boundaries and confirm actual account/client eligibility before any separately approved import or native discovery/behavior trial. [22 skill validation cases](testing/SKILLS_VALIDATION_PLAN.md) NOT TESTED. No phase advancement or new software.
+
+
+## Coordination update · 2026-12-16
+
+The [working guide](../README.md), [task templates](../prompts/README.md), [maintenance procedure](../ONDERHOUD.md) and [handoff template](../handoffs/README.md) are available. At the next handoff verify the starting revision and evidence links. Runtime integration and automated scheduling remain outside this documentation update.

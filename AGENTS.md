@@ -18,3 +18,7 @@ Read README.md, docs/MASTER_PROMPT.md, docs/concept/MASTER_CONCEPT.md, docs/PROJ
 
 ## Skills
 Read skills/README.md and select the most specific skills/<name>/SKILL.md for the authorized task. Read its full instructions before using it. A skill does not grant tools, permissions or approval; these rules and approved task scope still apply. Use skills/USAGE.md for supported client-specific discovery/import or manual reference. Do not install, execute or publish plugins without authorization. Canonical skills live only under skills/.
+
+## Project-Voxel work cycle
+
+Start from the [task brief](OPDRACHT.md) and check the target repository's current instructions. For internal work use the authorized project index. Keep private details out of this public repository. Read [tool boundaries](TOOLS.md) before execution. Use [maintenance](ONDERHOUD.md) for a read-only review and [handoff](OVERDRACHT.md) to resume. Keep GitHub Wikis disabled. Preserve negative results until new evidence supersedes them. A template does not run an agent or schedule a task.

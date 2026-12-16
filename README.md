@@ -2,11 +2,28 @@
 
 [Project-Voxel](https://github.com/Project-Voxel) · [Community](https://github.com/Project-Voxel/.github) · [Game hub](https://github.com/Project-Voxel/Voxel-Game)
 
+## Snel starten met Project-Voxel
+
+| Ik wil… | Open | Resultaat |
+| --- | --- | --- |
+| Een opdracht geven | [Opdracht](OPDRACHT.md) · [Startprompt](prompts/README.md) | Eén afgebakende taak met acceptatiecriteria |
+| Werk hervatten | [Overdracht](OVERDRACHT.md) · [Invulblad](handoffs/README.md) | Laatste controle, blokkade en vervolgstap |
+| Een onderhoudsronde doen | [Onderhoud](ONDERHOUD.md) | Wijzigingen en aandachtspunten met bewijs |
+| Een specialist kiezen | [16 vaardigheden](skills/README.md) · [Gebruik](skills/USAGE.md) | Instructies voor de gekozen taak |
+| Gereedschap of opslag controleren | [Tools](TOOLS.md) · [Windows en SSD](WINDOWS-EN-SSD.md) | Duidelijke grenzen voor de uitvoering |
+| Iets openbaar delen | [Veiligheid](VEILIGHEID.md) · [Meldprocedure](SECURITY.md) | Controle van rechten en gevoelige informatie |
+
+**Voor teamleden** · Open de centrale projectdocumentatie met je eigen toegang en kies **AI-start**. Daar staan de actuele interne bronnen en de laatste overdracht. Houd ingevulde opdrachten, bewijs en werkpaden binnen de toegestane omgeving.
+
+**Publieke bronnen** · [Organisatieprofiel](https://github.com/Project-Voxel/.github/tree/main/profile) · [Game en downloads](https://github.com/Project-Voxel/Voxel-Game/releases) · [Onderzoek](docs/research/) · [Werkafspraken](AGENTS.md)
+
+## Coordination baseline
+
 Use SHA-256 compatible Git on `main`. Keep public research in [docs](docs/) and reusable instructions in [skills](skills/). Review proposed changes with a human maintainer. Never include credentials, private development material or unpublished game details.
 
 > Central coordination of AI-assisted game development for collaborative Unreal Engine 5+ projects.
 
-**Concept version:** 0.3.0 | **Status:** Repository documentation and coordination | **Updated:** 2026-12-14
+**Concept version:** 0.3.0 | **Status:** Repository documentation and coordination | **Updated:** 2026-12-16
 
 AI Control Center (ACC) is a central GitHub repository for human coordination of AI-assisted game development, not a standalone application. No custom dashboard, AI engine, router, SDK adapter, database, backend, installer or updater is planned. Humans coordinate through Markdown and approved existing GitHub features.
 
