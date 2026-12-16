@@ -1,4 +1,8 @@
-# AI Control Center
+# AI-Control-Center
+
+[Project-Voxel](https://github.com/Project-Voxel) · [Community](https://github.com/Project-Voxel/.github) · [Game hub](https://github.com/Project-Voxel/Voxel-Game)
+
+Use SHA-256 compatible Git on `main`. Keep public research in [docs](docs/) and reusable instructions in [skills](skills/). Review proposed changes with a human maintainer. Never include credentials, private development material or unpublished game details.
 
 > Central coordination of AI-assisted game development for collaborative Unreal Engine 5+ projects.
 
